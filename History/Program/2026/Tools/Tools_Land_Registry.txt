@@ -1,0 +1,20 @@
+
+Log to Insert Land Registry: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:07:41
+Log to Insert Land Registry: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:07:43
+Log to Insert Land Registry: sathurusinghesup@gmail.com ta by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:07:43
+Log to Insert Land Registry: sathurusinghesup@gmail.com ta by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:07:50
+Log to Insert Land Registry: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:07:50
+Log to Insert Land Registry: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 17:10:34
+Log to Insert Land Registry: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 18:39:02
+Log to Export Land Registry CSV File: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 18:39:03
+
+
+ New Land Reg Insert: sathurusinghesup@gmail.com si 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 18:39:46 
+ : 
+Province     : North Western Province වයඹ පළාත வட மேற்கு மாகாணம்
+District     : Kurunegala කුරුණෑගල குருநாகல்
+Land Reg No  : 19
+Land Reg Name: Kurunegala කුරුණෑගල
+------------------------------------------------------------------- 
+Log to Insert Land Registry: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-02 - 04:35:32

@@ -1,0 +1,53 @@
+                             Transaction History
+
+ COMMISSINER PROVINCIAL REVENUE STA     Currency                 LKR                 
+PROVINCIAL REVENUE DEPARTMENT           Date & Time              2026/01/26 08:24:58           
+NO 30                                   A/C No.                  013100100021541     
+WACKWELLA ROAD                          Period                   23/01/2026 - 23/01/2026       
+GALLE 80000                   
+
+Date        Description                                        Ref                 Journal Sequence NumBranch No           Branch Name                       Debits             Credits          Account Balance
+
+23/01/2026  CA Cash Deposit 252000275641                       NA                  8                   72                  Ambalantota                                          31,240.00                 31,240.00
+23/01/2026  CA Cash Deposit 242 000 196 004                    NA                  23                  32                  Matara Uyanwatta                                     35,000.00                 66,240.00
+23/01/2026  CA Cash Deposit 262 000 016 242                    NA                  26                  77                  Weligama                                             19,800.00                 86,040.00
+23/01/2026  OthBnkhBnk Tfr 2 CA 262 000 003 778 LP867750 01310 NA                  856282              990                 GL Head Office                                        4,400.00                 90,440.00
+23/01/2026  CA Cash Deposit 224263 250                         NA                  74                  176                 Mid City                                             44,500.00                134,940.00
+23/01/2026  CA Cash Deposit 262 000 024 568                    NA                  87                  72                  Ambalantota                                           4,200.00                139,140.00
+23/01/2026  CA Cash Deposit 252000163979                       NA                  38                  288                 Kudawella                                             5,000.00                144,140.00
+23/01/2026  CA Cash Deposit                                    NA                  49                  208                 Battaramulla                                            500.00                144,640.00
+23/01/2026  CA Cash Deposit 262000019899                       NA                  53                  130                 Hakmana                                               7,150.00                151,790.00
+23/01/2026  CA Cash Deposit 252 000 219 698                    NA                  105                 135                 Dickwella                                            14,000.00                165,790.00
+23/01/2026  CA Cash Deposit 262000024758                       NA                  83                  169                 Galle Main Street                                    35,000.00                200,790.00
+23/01/2026  CA Cash Deposit 262000024717                       NA                  84                  169                 Galle Main Street                                    36,500.00                237,290.00
+23/01/2026  CA Cash Deposit 262000020046                       NA                  61                  67                  Tangalle                                            155,100.00                392,390.00
+23/01/2026  CA Cash Deposit 262000015194                       NA                  78                  67                  Tangalle                                             52,800.00                445,190.00
+23/01/2026  CA Cash Deposit 262000015335                       NA                  79                  67                  Tangalle                                             74,800.00                519,990.00
+23/01/2026  CA Cash Deposit 262000024923                       NA                  96                  169                 Galle Main Street                                    22,000.00                541,990.00
+23/01/2026  CA Cash Deposit 252000189750                       NA                  72                  35                  Ambalangoda                                          17,600.00                559,590.00
+23/01/2026  CA Cash Deposit 252000189727                       NA                  73                  35                  Ambalangoda                                          17,600.00                577,190.00
+23/01/2026  CA Cash Deposit 262000005971                       NA                  81                  87                  Baddegama                                             2,200.00                579,390.00
+23/01/2026  CA Cash Deposit 261000005197                       NA                  97                  67                  Tangalle                                              6,500.00                585,890.00
+23/01/2026  CA Cash Deposit 263000000673                       NA                  106                 169                 Galle Main Street                                    14,920.00                600,810.00
+23/01/2026  CA Cash Deposit 261000005205                       NA                  98                  67                  Tangalle                                            100,500.00                701,310.00
+23/01/2026  CA Cash Deposit 262000022968                       NA                  182                 77                  Weligama                                             13,200.00                714,510.00
+23/01/2026  CA Cash Deposit 252000274016                       NA                  85                  136                 Hikkaduwa                                             3,000.00                717,510.00
+23/01/2026  CA Cash Deposit 252 000 225 786                    NA                  112                 32                  Matara Uyanwatta                                      2,200.00                719,710.00
+23/01/2026  CA Cash Deposit 262 000 004 818                    NA                  175                 133                 Kamburupitiya                                         2,200.00                721,910.00
+23/01/2026  CA Cash Deposit 261000005155                       NA                  126                 197                 Uragasmanhandiya                                     79,000.00                800,910.00
+23/01/2026  CA Cash Deposit 261000005163                       NA                  127                 197                 Uragasmanhandiya                                     10,500.00                811,410.00
+23/01/2026  CA Cash Deposit 261000005171                       NA                  128                 197                 Uragasmanhandiya                                     39,000.00                850,410.00
+23/01/2026  CA Cash Deposit 261000005213                       NA                  100                 67                  Tangalle                                             16,500.00                866,910.00
+23/01/2026  CA Cash Deposit 252000215258                       NA                  77                  247                 Imaduwa                                               4,400.00                871,310.00
+23/01/2026  CA Cash Deposit 261000005239                       NA                  117                 67                  Tangalle                                             10,500.00                881,810.00
+23/01/2026  CA Cash Deposit 252 000 241 122                    NA                  125                 133                 Kamburupitiya                                        10,000.00                891,810.00
+23/01/2026  CA Cash Deposit 252000199098                       NA                  112                 130                 Hakmana                                               4,400.00                896,210.00
+23/01/2026  CA Cash Deposit 252 000 098 399                    NA                  165                 117                 Akuressa                                             18,300.00                914,510.00
+23/01/2026  CA Cash Deposit 262 000 025 524                    NA                  248                 72                  Ambalantota                                          41,800.00                956,310.00
+23/01/2026  CA Cash Deposit 262000019931                       NA                  90                  67                  Tangalle                                             30,000.00                986,310.00
+23/01/2026  CA Cash Deposit 261000005247                       NA                  91                  67                  Tangalle                                             39,000.00              1,025,310.00
+23/01/2026  CA Cash Deposit 262000025193                       NA                  198                 169                 Galle Main Street                                    18,700.00              1,044,010.00
+23/01/2026  CA Cash Deposit 224264 2164                        NA                  231                 176                 Mid City                                             99,000.00              1,143,010.00
+23/01/2026  CA Cash Deposit 262000023974                       NA                  199                 169                 Galle Main Street                                     2,125.00              1,145,135.00
+23/01/2026  CA Cash Deposit 252000209046                       NA                  81                  152                 Matara Dharmapala Ma                                  5,200.00              1,150,335.00
+23/01/2026  CA Transfer To CA                                  NA                  316                 13                  Galle fort                   1,150,335.00                                           0.00

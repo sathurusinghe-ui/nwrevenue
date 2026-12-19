@@ -1,0 +1,22 @@
+
+Log to GS Division Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:31:29
+
+
+ GS Division Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:31:45 
+ : 
+0 -	 0. This Page HL>>	GS Division Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+------------------------------------------------------------------- 
+Log to GS Division Setting: sathurusinghesup@gmail.com ta by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:01:56
+Log to GS Division Setting: sathurusinghesup@gmail.com ta by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:02:08
+Log to GS Division Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:02:08
+Log to GS Division Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:02:12

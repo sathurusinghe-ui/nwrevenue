@@ -1,0 +1,47 @@
+                             Transaction History
+
+ COMMISSINER PROVINCIAL REVENUE STA     Currency                 LKR                 
+PROVINCIAL REVENUE DEPARTMENT           Date & Time              2026/01/06 08:41:27           
+NO 30                                   A/C No.                  013100100021541     
+WACKWELLA ROAD                          Period                   05/01/2026 - 05/01/2026       
+GALLE 80000                   
+
+Date        Description                                        Ref                 Journal Sequence NumBranch No           Branch Name                       Debits             Credits          Account Balance
+
+05/01/2026  CA Cash Deposit 252000285244                       NA                  3                   169                 Galle Main Street                                     4,400.00              1,017,500.00
+05/01/2026  CA Cash Deposit 261000001261                       NA                  6                   169                 Galle Main Street                                    45,000.00              1,062,500.00
+05/01/2026  CA Cash Deposit                                    NA                  18                  60                  Morawaka                                              2,200.00              1,064,700.00
+05/01/2026  CA Cash Deposit 252 000 224 920                    NA                  31                  35                  Ambalangoda                                           6,000.00              1,070,700.00
+05/01/2026  CA Cash Deposit 252000121688                       NA                  16                  13                  Galle fort                                           15,000.00              1,085,700.00
+05/01/2026  CA Cash Deposit 261000001279                       NA                  35                  120                 Walasmulla                                           40,500.00              1,126,200.00
+05/01/2026  CA Cash Deposit 124                                NA                  45                  132                 Deniyaya                                              2,500.00              1,128,700.00
+05/01/2026  CA Cash Deposit 261000001295                       NA                  33                  154                 Balapitiya                                           50,500.00              1,179,200.00
+05/01/2026  CA Cash Deposit 252000174273                       NA                  114                 72                  Ambalantota                                          10,800.00              1,190,000.00
+05/01/2026  CA Cash Deposit 252 000 224 953                    NA                  63                  136                 Hikkaduwa                                             7,500.00              1,197,500.00
+05/01/2026  CA Cash Deposit 252 000 163 599                    NA                  71                  72                  Ambalantota                                          17,600.00              1,215,100.00
+05/01/2026  CA Cash Deposit 252 000 224 946                    NA                  64                  136                 Hikkaduwa                                             7,500.00              1,222,600.00
+05/01/2026  CA Cash Deposit 252 000 163 557                    NA                  72                  72                  Ambalantota                                          17,600.00              1,240,200.00
+05/01/2026  CA Cash Deposit 252 000 224 979                    NA                  65                  136                 Hikkaduwa                                             8,300.00              1,248,500.00
+05/01/2026  CA Cash Deposit 252000206992                       NA                  17                  169                 Galle Main Street                                    22,000.00              1,270,500.00
+05/01/2026  CA Cash Deposit 261000001329                       NA                  68                  67                  Tangalle                                             20,500.00              1,291,000.00
+05/01/2026  CA Cash Deposit 252000252095                       NA                  70                  234                 Batapola                                              3,000.00              1,294,000.00
+05/01/2026  CA Cash Deposit 252000217809                       NA                  135                 35                  Ambalangoda                                          10,000.00              1,304,000.00
+05/01/2026  CA Cash Deposit 252 000 255 957                    NA                  119                 154                 Balapitiya                                            3,300.00              1,307,300.00
+05/01/2026  CA Cash Deposit 542/219934                         NA                  72                  67                  Tangalle                                             20,500.00              1,327,800.00
+05/01/2026  CA Cash Deposit 543/223472                         NA                  73                  67                  Tangalle                                             20,500.00              1,348,300.00
+05/01/2026  CA Cash Deposit 261000001303                       NA                  75                  67                  Tangalle                                            130,500.00              1,478,800.00
+05/01/2026  CA Cash Deposit 261000001097                       NA                  87                  67                  Tangalle                                             23,000.00              1,501,800.00
+05/01/2026  CA Cash Deposit 261000001246                       NA                  137                 130                 Hakmana                                               1,500.00              1,503,300.00
+05/01/2026  CA Cash Deposit 261000001253                       NA                  138                 130                 Hakmana                                                 750.00              1,504,050.00
+05/01/2026  CA Cash Deposit 261000001287                       NA                  139                 130                 Hakmana                                               7,000.00              1,511,050.00
+05/01/2026  CA Cash Deposit 252 000 266 343                    NA                  199                 35                  Ambalangoda                                          22,000.00              1,533,050.00
+05/01/2026  CA Cash Deposit 261000001337                       NA                  125                 130                 Hakmana                                              19,000.00              1,552,050.00
+05/01/2026  CA Cash Deposit 252000205861                       NA                  146                 13                  Galle fort                                           17,600.00              1,569,650.00
+05/01/2026  CA Cash Deposit 252000264314                       NA                  206                 188                 Ahangama                                             19,800.00              1,589,450.00
+05/01/2026  CA Cash Deposit 261000001345                       NA                  188                 67                  Tangalle                                             79,000.00              1,668,450.00
+05/01/2026  CA Cash Deposit 262000002648                       NA                  122                 67                  Tangalle                                             44,000.00              1,712,450.00
+05/01/2026  CA Cash Deposit 261000001352                       NA                  189                 67                  Tangalle                                             39,000.00              1,751,450.00
+05/01/2026  CA Cash Deposit 252000125663                       NA                  127                 67                  Tangalle                                             27,500.00              1,778,950.00
+05/01/2026  CA Cash Deposit 252 000 200 888                    NA                  240                 154                 Balapitiya                                          190,000.00              1,968,950.00
+05/01/2026  CA Transfer To CA                                  NA                  337                 13                  Galle fort                   1,968,950.00                                           0.00
+05/01/2026  RMB SA Trf CA 3rdPty 2520002444472   IBMB     2722 NA                  256994              990                 GL Head Office                                        9,750.00                  9,750.00

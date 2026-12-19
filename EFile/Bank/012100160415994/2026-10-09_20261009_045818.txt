@@ -1,0 +1,37 @@
+                             Transaction History
+
+ COMMISSINER PROVINCIAL REVENUE STA     Currency                 LKR                 
+PROVINCIAL REVENUE DEPARTMENT           Date & Time              2026/01/05 08:13:22           
+NO 30                                   A/C No.                  013100100021541     
+WACKWELLA ROAD                          Period                   02/01/2026 - 02/01/2026       
+GALLE 80000                   
+
+Date        Description                                        Ref                 Journal Sequence NumBranch No           Branch Name                       Debits             Credits          Account Balance
+
+02/01/2026  CA Cash Deposit 65  222710                         NA                  5                   35                  Ambalangoda                                         339,000.00                339,000.00
+02/01/2026  CA Cash Deposit 252000187150                       NA                  7                   154                 Balapitiya                                            5,600.00                344,600.00
+02/01/2026  CA Cash Deposit 252000214764                       NA                  31                  188                 Ahangama                                              5,400.00                350,000.00
+02/01/2026  CA Cash Deposit 262000000550                       NA                  86                  169                 Galle Main Street                                    20,000.00                370,000.00
+02/01/2026  CA Cash Deposit 261000000545                       NA                  44                  67                  Tangalle                                             83,000.00                453,000.00
+02/01/2026  CA Cash Deposit 261000000586                       NA                  40                  67                  Tangalle                                              1,500.00                454,500.00
+02/01/2026  CA Cash Deposit 261000000578                       NA                  45                  67                  Tangalle                                            100,500.00                555,000.00
+02/01/2026  CA Cash Deposit DEED 46   223083                   NA                  35                  320                 Golden Jubilee Branc                              1,808,080.00              2,363,080.00
+02/01/2026  CA Cash Deposit 252000289576                       NA                  117                 120                 Walasmulla                                           27,500.00              2,390,580.00
+02/01/2026  CA Cash Deposit 261000000735                       NA                  72                  67                  Tangalle                                            351,000.00              2,741,580.00
+02/01/2026  CA Cash Deposit 252000278694                       NA                  43                  13                  Galle fort                                            3,125.00              2,744,705.00
+02/01/2026  CA Cash Deposit 252000278710                       NA                  44                  13                  Galle fort                                            5,750.00              2,750,455.00
+02/01/2026  CA Cash Deposit 252000278728                       NA                  45                  13                  Galle fort                                            9,750.00              2,760,205.00
+02/01/2026  CA Cash Deposit 252000278736                       NA                  46                  13                  Galle fort                                              750.00              2,760,955.00
+02/01/2026  CA Cash Deposit 252000278751                       NA                  47                  13                  Galle fort                                            1,250.00              2,762,205.00
+02/01/2026  CA Cash Deposit 252000166535                       NA                  101                 73                  Elpitiya                                              1,500.00              2,763,705.00
+02/01/2026  CA Cash Deposit 217114                             NA                  105                 35                  Ambalangoda                                          59,000.00              2,822,705.00
+02/01/2026  CA Cash Deposit 217113                             NA                  106                 35                  Ambalangoda                                          40,500.00              2,863,205.00
+02/01/2026  CA Cash Deposit 252000212479                       NA                  116                 35                  Ambalangoda                                           8,000.00              2,871,205.00
+02/01/2026  CA Cash Deposit 252000212453                       NA                  117                 35                  Ambalangoda                                           7,000.00              2,878,205.00
+02/01/2026  CA Cash Deposit 252000204708                       NA                  185                 169                 Galle Main Street                                    50,000.00              2,928,205.00
+02/01/2026  CA Cash Deposit 224399 1030                        NA                  119                 176                 Mid City                                             30,500.00              2,958,705.00
+02/01/2026  CA Cash Deposit 252000249190                       NA                  171                 197                 Uragasmanhandiya                                      5,500.00              2,964,205.00
+02/01/2026  CA Cash Deposit 252000271459                       NA                  163                 77                  Weligama                                              7,000.00              2,971,205.00
+02/01/2026  CA Cash Deposit 262   000  000  808                NA                  134                 32                  Matara Uyanwatta                                     52,800.00              3,024,005.00
+02/01/2026  OthBnkhBnk Tfr 2 CA 261000000420    LP667223 01310 NA                  878266              990                 GL Head Office                                      199,000.00              3,223,005.00
+02/01/2026  CA Transfer To CA                                  NA                  174                 13                  Galle fort                   3,223,005.00                                           0.00

@@ -1,0 +1,354 @@
+
+Log to Land Reg Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:47:48
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:50:39
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:53:44
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:54:23 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Land Reg  Details>>	Land Reg Details					ඉඩම් රෙජිස්ට්‍රාර් විස්තර										
+2 -	 2.Name of Land Reg>>	Name of Land Reg					ඉඩම් රෙජිස්ට්‍රාර්										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:54:23
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:56:11 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:56:11
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:56:51 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:56:51
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:05:28 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:05:28
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:08:03 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					ලියාපදංචියට ඔබන්න										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:08:03
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:12:06 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+7 -	 7.037 222 3806>>	037 222 3806					037 222 3806										
+8 -	 8. 037 222 5771>>	037 222 5771					037 222 5771										
+9 -	 9. 071 829 6331>>	071 829 6331					071 829 6331										
+10 -	 10.Tel No>>	071 829 6331															
+11 -	 11.Tel No>>	071 829 6331															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:12:06
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:14:45 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+7 -	 7.037 222 3806>>	037 222 3806					037 222 3806										
+8 -	 8. 037 222 5771>>	037 222 5771					037 222 5771										
+9 -	 9. 071 829 6331>>	071 829 6331					071 829 6331										
+10 -	 10.Tel No>>	071 829 6331															
+11 -	 11.Tel No>>	071 829 6331															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:14:45
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:18:41 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806					037 222 3806										
+9 -	 9.037 222 5771>>	037 222 5771					037 222 5771										
+10 -	 10.Tel No>>	071 829 6331					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:18:41
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:24:00 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806					037 222 3806										
+9 -	 9.037 222 5771>>	037 222 5771					037 222 5771										
+10 -	 10.Tel No>>	071 829 6331					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+14 -	 14. Email or Username>>	Email or Username					විද්‍යුත් තැපැල හෝ පිවිසුම් නම										
+15 -	 15. Password>>	Password					මුරපදය										
+16 -	 16. Verification Code>>	Verification Code					තහවුරු කේතය										
+17 -	 17. Verification Code Enter Here>>	Verification Code Enter Here					තහවුරු කේතය අැතුළත් කරන්න										
+18 -	 18. Enter Code>>	Enter Code					කේතය අැතුල් කරන්න										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:24:00
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:25:23 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806,					037 222 3806,										
+9 -	 9.037 222 5771>>	037 222 5771,					037 222 5771,										
+10 -	 10.Tel No>>	071 829 6331,					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331,															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+14 -	 14. Email or Username>>	Email or Username					විද්‍යුත් තැපැල හෝ පිවිසුම් නම										
+15 -	 15. Password>>	Password					මුරපදය										
+16 -	 16. Verification Code>>	Verification Code					තහවුරු කේතය										
+17 -	 17. Verification Code Enter Here>>	Verification Code Enter Here					තහවුරු කේතය අැතුළත් කරන්න										
+18 -	 18. Enter Code>>	Enter Code					කේතය අැතුල් කරන්න										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:25:23
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:29:19 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806,					037 222 3806,										
+9 -	 9.037 222 5771>>	037 222 5771,					037 222 5771,										
+10 -	 10.Tel No>>	071 829 6331,					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331,															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+14 -	 14. Email or Username>>	Email or Username					විද්‍යුත් තැපැල හෝ පිවිසුම් නම										
+15 -	 15. Password>>	Password					මුරපදය										
+16 -	 16. Verification Code>>	Verification Code					තහවුරු කේතය										
+17 -	 17. Verification Code Enter Here>>	Verification Code Enter Here					තහවුරු කේතය අැතුළත් කරන්න										
+18 -	 18. Enter Code>>	Enter Code					කේතය අැතුල් කරන්න										
+19 -	 19. New here?>>	New here?					නවකයන් මෙහි?										
+20 -	 20. Sign up with your email/phone number to get started.>>	Sign up with your email/phone number to get started.					පරිශිලකයන් සැදීමට ඔබගේ විද්‍යුත් තැපෑල/ ජංගම දුරකතන අංකය මගින් අාරම්භ කරන්න										
+21 -	 21.  Forgot Password?>>	Forgot Password?					මුර පදය අමතක වුනා ද?										
+22 -	 22. Log In>>	Log In					පිවිසෙන්න										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:29:19
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:32:38 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806,					037 222 3806,										
+9 -	 9.037 222 5771>>	037 222 5771,					037 222 5771,										
+10 -	 10.Tel No>>	071 829 6331,					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331,															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+14 -	 14. Email or Username>>	Email or Username					විද්‍යුත් තැපැල හෝ පිවිසුම් නම										
+15 -	 15. Password>>	Password					මුරපදය										
+16 -	 16. Verification Code>>	Verification Code					තහවුරු කේතය										
+17 -	 17. Verification Code Enter Here>>	Verification Code Enter Here					තහවුරු කේතය අැතුළත් කරන්න										
+18 -	 18. Enter Code>>	Enter Code					කේතය අැතුල් කරන්න										
+19 -	 19. New here?>>	New here?					නවකයන් මෙහි?										
+20 -	 20. Sign up with your email/phone number to get started.>>	Sign up with your email/phone number to get started.					පරිශිලකයන් සැදීමට ඔබගේ විද්‍යුත් තැපෑල/ ජංගම දුරකතන අංකය මගින් අාරම්භ කරන්න										
+21 -	 21.  Forgot Password?>>	Forgot Password?					මුර පදය අමතක වුනා ද?										
+22 -	 22. Log In>>	Log In					පිවිසෙන්න										
+23 -	 23. Or log in with your mobile number (Only Notary)>>	Or log in with your mobile number (Only Notary)					ඔබ නොතාරිස්වරයකු නම් ඔබේ ජංගම දුරකතන අංකයෙන් පිවිසීමට										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:32:38
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:34:37 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806,					037 222 3806,										
+9 -	 9.037 222 5771>>	037 222 5771,					037 222 5771,										
+10 -	 10.Tel No>>	071 829 6331,					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331,															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+14 -	 14. Email or Username>>	Email or Username					විද්‍යුත් තැපැල හෝ පිවිසුම් නම										
+15 -	 15. Password>>	Password					මුරපදය										
+16 -	 16. Verification Code>>	Verification Code					තහවුරු කේතය										
+17 -	 17. Verification Code Enter Here>>	Verification Code Enter Here					තහවුරු කේතය අැතුළත් කරන්න										
+18 -	 18. Enter Code>>	Enter Code					කේතය අැතුල් කරන්න										
+19 -	 19. New here?>>	New here?					නවකයන් මෙහි?										
+20 -	 20. Sign up with your email/phone number to get started.>>	Sign up with your email/phone number to get started.					පරිශිලකයන් සැදීමට ඔබගේ විද්‍යුත් තැපෑල/ ජංගම දුරකතන අංකය මගින් අාරම්භ කරන්න										
+21 -	 21.  Forgot Password?>>	Forgot Password?					මුර පදය අමතක වුනා ද?										
+22 -	 22. Log In>>	Log In					පිවිසෙන්න										
+23 -	 23. Or log in with your mobile number (Only Notary)>>	Or log in with your mobile number (Only Notary)					ඔබ නොතාරිස්වරයකු නම් ඔබේ ජංගම දුරකතන අංකයෙන් පිවිසීමට										
+24 -	 24. Enter your Registered Mobile number>>	Enter your Registered Mobile number (Stampduty System)					ඔබ මෙම පද්ධතියේ ලියාපදිංචි වු ජංගම දුරකතන අංකය අැතුල් කරන්න										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:34:37
+
+
+ Front Page Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:37:56 
+ : 
+0 -	 0. This Page HL>>	Front Page in Web Site					වෙබ් අඩවියේ මුල් පිටුවේ විස්තර සැකසුම්										
+1 -	 1. Stampduty System - NW>>	Stampduty System - NW					මුද්දර ගාස්තු පද්ධතිය - වයඹ										
+2 -	 2.Revenue - NW>>	Revenue - NW					අාදායම් - වයඹ										
+3 -	 3. Log In>>	Log In					පිවිසුම										
+4 -	 4. Create Stampduty Pay in Slip with us before? Log in with your details>>	Create Stampduty Pay in Slip with us before? Log in with your details					මුද්දර ගාස්තු ගෙවීම්පත සැකසීමට පෙර, ඔබගේ තෙරතුරු ලබා දෙන්න										
+5 -	 5.New member?>>	New member?					නව සාමාජිකයකු ද?										
+6 -	 6.Click here to register>>	Click here to register					Click here to register										
+7 -	 7.Have trouble logging in? Call us on>>	Have trouble logging in? Call us on					ඔබට ගැටළුවක් ද? අප අමතන්න										
+8 -	 8.037 222 3806>>	037 222 3806,					037 222 3806,										
+9 -	 9.037 222 5771>>	037 222 5771,					037 222 5771,										
+10 -	 10.Tel No>>	071 829 6331,					071 829 6331										
+11 -	 11.Tel No>>	071 829 6331,															
+12 -	 12.Tel No>>	071 829 6331															
+13 -	 13.(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)>>	(Monday to Friday (Only Working day) hours 9.00a.m to 4.00p.m)					සදුදා සිට සිකුරාද දක්වා (වැඩ කරන දිනවල) පෙරවරු 9.00 සිට සවස 4.00 පමණි										
+14 -	 14. Email or Username>>	Email or Username					විද්‍යුත් තැපැල හෝ පිවිසුම් නම										
+15 -	 15. Password>>	Password					මුරපදය										
+16 -	 16. Verification Code>>	Verification Code					තහවුරු කේතය										
+17 -	 17. Verification Code Enter Here>>	Verification Code Enter Here					තහවුරු කේතය අැතුළත් කරන්න										
+18 -	 18. Enter Code>>	Enter Code					කේතය අැතුල් කරන්න										
+19 -	 19. New here?>>	New here?					නවකයන් මෙහි?										
+20 -	 20. Sign up with your email/phone number to get started.>>	Sign up with your email/phone number to get started.					පරිශිලකයන් සැදීමට ඔබගේ විද්‍යුත් තැපෑල/ ජංගම දුරකතන අංකය මගින් අාරම්භ කරන්න										
+21 -	 21.  Forgot Password?>>	Forgot Password?					මුර පදය අමතක වුනා ද?										
+22 -	 22. Log In>>	Log In					පිවිසෙන්න										
+23 -	 23. Or log in with your mobile number (Only Notary)>>	Or log in with your mobile number (Only Notary)					ඔබ නොතාරිස්වරයකු නම් ඔබේ ජංගම දුරකතන අංකයෙන් පිවිසීමට										
+24 -	 24. Enter your Registered Mobile number>>	Enter your Registered Mobile number (Stampduty System)					ඔබ මෙම පද්ධතියේ ලියාපදිංචි වු ජංගම දුරකතන අංකය අැතුල් කරන්න										
+25 -	 25. Sri Lanka>>	Sri Lanka					ශ්‍රී ලංකාව										
+26 -	 26.>>	07XXXXXXXX					07XXXXXXXX										
+27 -	 27. Verify Number>>	Verify Number					අංකය තහවුරු කරන්න										
+28 -	 28. OTP Number>>	OTP Number					OTP අංකය										
+29 -	 29. Submit>>	Submit					අැතුල් කරන්න										
+------------------------------------------------------------------- 
+Log to Front Page Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 05:37:56

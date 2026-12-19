@@ -1,0 +1,233 @@
+
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:22:41
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:25:32
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:28:31
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:35:19
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:36:16
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:35:03
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:43:59
+Log to Insert Department Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:44:01
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:44:06 
+ : 
+Off No   : 1
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE පළාත් ආදායම් දෙපාර්තමේන්තුව மாகாண இறைவரித் திணைக்களம்
+------------------------------------------------------------------- 
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:44:16 
+ : 
+Off No   : 11
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE 1 පළාත් ආදායම් දෙපාර්තමේන්තුව 1 மாகாண இறைவரித் திணைக்களம் 1
+------------------------------------------------------------------- 
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:44:36 
+ : 
+Off No   : 2
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE 3 පළාත් ආදායම් දෙපාර්තමේන්තුව 3 மாகாண இறைவரித் திணைக்களம் 3
+------------------------------------------------------------------- 
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com si 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 03:45:20 
+ : 
+Off No   : 1
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE පළාත් ආදායම් දෙපාර්තමේන්තුව மாகாண இறைவரித் திணைக்களம்
+------------------------------------------------------------------- 
+Log to Export Department Details CSV File: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:11:05
+Log to Export Department Details CSV File: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:19:56
+Log to Export Department Details CSV File: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:26:11
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com si 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:29:30 
+ : 
+Off No   : 2
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE 3 පළාත් ආදායම් දෙපාර්තමේන්තුව 3 மாகாண இறைவரித் திணைக்களம் 3
+------------------------------------------------------------------- 
+Log to Export Department Details CSV File: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:29:43
+Log to Export Department Details TXT File: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:46:19
+Log to Export Department Details CSV File: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:49:28
+Log to Export Department Details CSV File: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:49:55
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:44:25 
+ : 
+Off No   : 1
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE 2 පළාත් ආදායම් දෙපාර්තමේන්තුව 2 மாகாண இறைவரித் திணைக்களம் 2
+Off Add : වයඹ පළාත2 පළාත් සභා සංකීර්ණය2 කුරුණෑගල2 வடமேல் மாகாணம2 மாகாண சபை வளாகம்2 குருநாகல்2 Northwestern Province2 Provincial Council Complex2 Kurunegala2
+Off Tel No : 037-22257712 2 2
+Off Fax No : 037-22238062
+Off SMS No : 2
+Off Email Add : Revdepnwp@gmail.com2
+Off Web : www.prorevdept.nw.gov.lk2
+------------------------------------------------------------------- 
+
+
+ New Department Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:45:05 
+ : 
+Off No   : 1
+Off Name : DEPARTMENT OF PROVINCIAL REVENUE 2 පළාත් ආදායම් දෙපාර්තමේන්තුව 2 மாகாண இறைவரித் திணைக்களம் 2
+Off Add : වයඹ පළාත2 පළාත් සභා සංකීර්ණය2 කුරුණෑගල2 வடமேல் மாகாணம2 மாகாண சபை வளாகம்2 குருநாகல்2 Northwestern Province2 Provincial Council Complex2 Kurunegala2
+Off Tel No : 037-22257712 2 2
+Off Fax No : 037-22238062
+Off SMS No : 2
+Off Email Add : Revdepnwp@gmail.com2
+Off Web : www.prorevdept.nw.gov.lk2
+------------------------------------------------------------------- 
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:47:23 
+ : 
+Off No     : 1
+Off Name   : DEPARTMENT OF PROVINCIAL REVENUE 2 පළාත් ආදායම් දෙපාර්තමේන්තුව 2 மாகாண இறைவரித் திணைக்களம் 2
+Off Add    : වයඹ පළාත2 පළාත් සභා සංකීර්ණය2 කුරුණෑගල2 வடமேல் மாகாணம2 மாகாண சபை வளாகம்2 குருநாகல்2 Northwestern Province2 Provincial Council Complex2 Kurunegala2
+Off Tel No : 037-22257712 2 2
+Off Fax No : 037-22238062
+Off SMS No : 2
+Off Email  : Revdepnwp@gmail.com2
+Off Web    : www.prorevdept.nw.gov.lk2
+------------------------------------------------------------------- 
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:47:55 
+ : 
+Off No     : 1
+Off Name   : DEPARTMENT OF PROVINCIAL REVENUE පළාත් ආදායම් දෙපාර්තමේන්තුව மாகாண இறைவரித் திணைக்களம்
+Off Add    : වයඹ පළාත පළාත් සභා සංකීර්ණය කුරුණෑගල வடமேல் மாகாணம மாகாண சபை வளாகம் குருநாகல் Northwestern Province Provincial Council Complex Kurunegala
+Off Tel No : 037-2225771  
+Off Fax No : 037-2223806
+Off SMS No : 
+Off Email  : Revdepnwp@gmail.com
+Off Web    : www.prorevdept.nw.gov.lk
+------------------------------------------------------------------- 
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 06:16:41 
+ : 
+Off No     : 1
+Off Name   : DEPARTMENT OF PROVINCIAL REVENUE පළාත් ආදායම් දෙපාර්තමේන්තුව மாகாண இறைவரித் திணைக்களம்
+Off Add    : වයඹ පළාත පළාත් සභා සංකීර්ණය කුරුණෑගල வடமேல் மாகாணம மாகாண சபை வளாகம் குருநாகல் Northwestern Province Provincial Council Complex Kurunegala
+Off Tel No : 037-2225771  
+Off Fax No : 037-2223806
+Off SMS No : 
+Off Email  : Revdepnwp@gmail.com
+Off Web    : www.prorevdept.nw.gov.lk
+Dept Head Name :   
+Dept Head Post : කොමසාරිස්  Commissioner
+Dept Head Tel No : 037-2223806
+Dept Head Fax No : 037-2223806
+Dept Head Email : 2
+Off Head Name : 2 2 2
+Off Head Post : 2  2
+Off Head Tel No : 2
+Off Head Fax No : 2
+Off Head Email : 2
+------------------------------------------------------------------- 
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 06:16:49 
+ : 
+Off No     : 1
+Off Name   : DEPARTMENT OF PROVINCIAL REVENUE පළාත් ආදායම් දෙපාර්තමේන්තුව மாகாண இறைவரித் திணைக்களம்
+Off Add    : වයඹ පළාත පළාත් සභා සංකීර්ණය කුරුණෑගල வடமேல் மாகாணம மாகாண சபை வளாகம் குருநாகல் Northwestern Province Provincial Council Complex Kurunegala
+Off Tel No : 037-2225771  
+Off Fax No : 037-2223806
+Off SMS No : 
+Off Email  : Revdepnwp@gmail.com
+Off Web    : www.prorevdept.nw.gov.lk
+Dept Head Name :   
+Dept Head Post : කොමසාරිස්  Commissioner
+Dept Head Tel No : 037-2223806
+Dept Head Fax No : 037-2223806
+Dept Head Email : 2
+Off Head Name : 2 2 2
+Off Head Post : 2  2
+Off Head Tel No : 2
+Off Head Fax No : 2
+Off Head Email : 2
+------------------------------------------------------------------- 
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 06:18:22 
+ : 
+Off No     : 1
+Off Name   : DEPARTMENT OF PROVINCIAL REVENUE පළාත් ආදායම් දෙපාර්තමේන්තුව மாகாண இறைவரித் திணைக்களம்
+Off Add    : වයඹ පළාත පළාත් සභා සංකීර්ණය කුරුණෑගල வடமேல் மாகாணம மாகாண சபை வளாகம் குருநாகல் Northwestern Province Provincial Council Complex Kurunegala
+Off Tel No : 037-2225771  
+Off Fax No : 037-2223806
+Off SMS No : 
+Off Email  : Revdepnwp@gmail.com
+Off Web    : www.prorevdept.nw.gov.lk
+Dept Head Name :   
+Dept Head Post : කොමසාරිස්  Commissioner
+Dept Head Tel No : 037-2223806
+Dept Head Fax No : 037-2223806
+Dept Head Email : 2
+Off Head Name : 2 2 2
+Off Head Post : 2 2 2
+Off Head Tel No : 2
+Off Head Fax No : 2
+Off Head Email : 2
+------------------------------------------------------------------- 
+Log to Insert Department Details: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:46:28
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com si 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:50:04 
+ : 
+Off No     : 5
+Off Name   : 5 5 5
+Off Add    : 5 5 5 5 5 5 5 5 5
+Off Tel No : 5 5 5
+Off Fax No : 5
+Off SMS No : 5
+Off Email  : 5
+Off Web    : 5
+Dept Head Name : 5 5 5
+Dept Head Post : 5  5
+Dept Head Tel No : 5
+Dept Head Fax No : 5
+Dept Head Email : 5
+Off Head Name : 5 5 5
+Off Head Post : 5 5 5
+Off Head Tel No : 5
+Off Head Fax No : 5
+Off Head Email : 5
+------------------------------------------------------------------- 
+
+
+ New Department Details Save/Update: sathurusinghesup@gmail.com si 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:51:36 
+ : 
+Off No     : 5
+Off Name   : 5 5 5
+Off Add    : 5 5 5 5 5 5 5 5 5
+Off Tel No : 5 5 5
+Off Fax No : 5
+Off SMS No : 5
+Off Email  : 5
+Off Web    : 5
+Dept Head Name : 5 5 5
+Dept Head Post : 5  5
+Dept Head Tel No : 5
+Dept Head Fax No : 5
+Dept Head Email : 5
+Off Head Name : 5 5 5
+Off Head Post : 5 5 5
+Off Head Tel No : 5
+Off Head Fax No : 5
+Off Head Email : 5
+------------------------------------------------------------------- 

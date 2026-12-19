@@ -1,0 +1,91 @@
+                             Transaction History
+
+ N W P COMM OF REVENUE STAMP DUTY C     Currency                 LKR                 
+PROVINCIAL REVENUE DEPARTMENT NWP       Date & Time              2026/09/30 10:51:43           
+                                        A/C No.                  012100160415994     
+                                        Period                   30/09/2026 - 30/09/2026       
+KURUNEGALA 60000              
+
+Date        Description                                        Ref                 Journal Sequence NumBranch No           Branch Name                       Debits             Credits          Account Balance
+
+30/09/2026  CA Cash Deposit 059878/7732                        NA                  2                   163                 Wariyapola                        125,455.00         27,000.00             33,862,345.00
+30/09/2026  CA Cash Deposit 074446/7504                        NA                  3                   24                  Chilaw                                               40,500.00             33,862,345.00
+30/09/2026  CA Cash Deposit 15459 060069                       NA                  3                   163                 Wariyapola                                           17,000.00             33,879,345.00
+30/09/2026  CA Cash Deposit 108894-135                         NA                  3                   12                  Kurunegala                                            5,000.00             33,884,345.00
+30/09/2026  CA Cash Deposit 100838 9324                        NA                  1                   9                   Puttlam                                             105,000.00             33,989,345.00
+30/09/2026  CA Cash Deposit 6195/086381                        NA                  7                   59                  Polgahawela                                          55,000.00             34,044,345.00
+30/09/2026  CA Cash Deposit 6196/086379                        NA                  8                   59                  Polgahawela                                          99,000.00             34,143,345.00
+30/09/2026  CA Cash Deposit 600160 012 6000 008 637 8          NA                  9                   59                  Polgahawela                                           7,000.00             34,150,345.00
+30/09/2026  CA Cash Deposit 099256/2446                        NA                  8                   226                 Kurunegala Maliyadev                                 65,000.00             34,215,345.00
+30/09/2026  CA Cash Deposit 030809  6914                       NA                  5                   28                  Kuliyapitiya                                        159,000.00             34,374,345.00
+30/09/2026  CA Cash Deposit 105684/13889                       NA                  3                   144                 Hettipola                                           175,000.00             34,549,345.00
+30/09/2026  CA Cash Deposit 016520-2600                        NA                  4                   28                  Kuliyapitiya                                         27,000.00             34,549,345.00
+30/09/2026  CA Cash Deposit 016521-2610                        NA                  5                   28                  Kuliyapitiya                                            750.00             34,550,095.00
+30/09/2026  CA Cash Deposit 016522-2612                        NA                  6                   28                  Kuliyapitiya                                        159,000.00             34,709,095.00
+30/09/2026  CA Cash Deposit 104804/3975(45)                    NA                  7                   193                 Ridigama                                             19,000.00             34,728,095.00
+30/09/2026  CA Cash Deposit 016523-2613                        NA                  7                   28                  Kuliyapitiya                                         11,000.00             34,739,095.00
+30/09/2026  CA Cash Deposit 6002262000000188                   NA                  8                   28                  Kuliyapitiya                                          4,000.00             34,769,595.00
+30/09/2026  CA Cash Deposit 263/067600                         NA                  13                  52                  Maho                                                  1,500.00             34,771,095.00
+30/09/2026  CA Cash Deposit 262000000196                       NA                  9                   28                  Kuliyapitiya                                          4,400.00             34,779,595.00
+30/09/2026  CA Cash Deposit 016556-2621                        NA                  10                  28                  Kuliyapitiya                                          8,500.00             34,788,095.00
+30/09/2026  CA Cash Deposit 016558-2622                        NA                  11                  28                  Kuliyapitiya                                          4,000.00             34,792,095.00
+30/09/2026  CA Cash Deposit 072387  6000                       NA                  3                   83                  Nattandiya                                          199,000.00             34,792,095.00
+30/09/2026  CA Cash Deposit 016559-2623                        NA                  12                  28                  Kuliyapitiya                                         39,000.00             34,831,095.00
+30/09/2026  CA Cash Deposit 030934-327                         NA                  9                   28                  Kuliyapitiya                                         67,000.00             34,898,095.00
+30/09/2026  CA Cash Deposit 086406 655                         NA                  16                  59                  Polgahawela                                         223,000.00             35,121,095.00
+30/09/2026  CA Cash Deposit 052894/22072                       NA                  6                   125                 Kalpitiya                                             4,500.00             35,125,595.00
+30/09/2026  CA Cash Deposit 005188/22073                       NA                  7                   125                 Kalpitiya                                             4,500.00             35,130,095.00
+30/09/2026  CA Cash Deposit 1673                               NA                  32                  184                 Galgamuwa                                             3,000.00             35,133,095.00
+30/09/2026  CA Cash Deposit 2647 084548                        NA                  14                  82                  Narammala                                             3,000.00             35,136,095.00
+30/09/2026  CA Cash Deposit 2648  097467                       NA                  15                  82                  Narammala                                             3,000.00             35,139,095.00
+30/09/2026  CA Cash Deposit 105693/184                         NA                  14                  144                 Hettipola                                           159,000.00             35,298,095.00
+30/09/2026  CA Cash Deposit 105677/1081                        NA                  12                  144                 Hettipola                                             9,000.00             35,298,095.00
+30/09/2026  CA Cash Deposit 105667/1024                        NA                  13                  144                 Hettipola                                            10,500.00             35,308,595.00
+30/09/2026  CA Cash Deposit 108711/1568                        NA                  13                  226                 Kurunegala Maliyadev                                    600.00             35,309,195.00
+30/09/2026  CA Cash Deposit 108712/1569                        NA                  14                  226                 Kurunegala Maliyadev                                    600.00             35,309,795.00
+30/09/2026  CA Cash Deposit 097236/2621                        NA                  15                  226                 Kurunegala Maliyadev                                 25,000.00             35,334,795.00
+30/09/2026  CA Cash Deposit DEED NO-95/945888/KURUNEGALA       NA                  30                  273                 Kadawatha                                            39,000.00             35,373,795.00
+30/09/2026  CA Cash Deposit 1730 / 072414                      NA                  21                  322                 Marawila                                             31,000.00             35,404,795.00
+30/09/2026  CA Cash Deposit 038481/20634                       NA                  21                  144                 Hettipola                                             5,000.00             35,409,795.00
+30/09/2026  CA Cash Deposit 3476 / 019064                      NA                  22                  322                 Marawila                                             59,000.00             35,468,795.00
+30/09/2026  CA Cash Deposit 109107 31145                       NA                  38                  12                  Kurunegala                                           59,000.00             35,527,795.00
+30/09/2026  CA Cash Deposit 108102 210                         NA                  19                  9                   Puttlam                                               6,500.00             35,527,795.00
+30/09/2026  CA Cash Deposit 108101 212                         NA                  20                  9                   Puttlam                                               7,000.00             35,534,795.00
+30/09/2026  CA Cash Deposit 099279/164                         NA                  8                   12                  Kurunegala                                           79,000.00             35,613,795.00
+30/09/2026  CA Cash Deposit 036224 454                         NA                  21                  9                   Puttlam                                              31,000.00             35,644,795.00
+30/09/2026  CA Cash Deposit 107693-2266                        NA                  26                  12                  Kurunegala                                            4,500.00             35,649,295.00
+30/09/2026  CA Cash Deposit 067940/ 2779                       NA                  46                  360                 Polpithigama                                         15,000.00             35,664,295.00
+30/09/2026  CA Cash Deposit 067942 / 2781                      NA                  47                  360                 Polpithigama                                         59,000.00             35,723,295.00
+30/09/2026  CA Cash Deposit 067941/ 2780                       NA                  48                  360                 Polpithigama                                         19,000.00             35,742,295.00
+30/09/2026  CA Cash Deposit 108915/1791                        NA                  10                  12                  Kurunegala                                          119,000.00             35,861,295.00
+30/09/2026  CA Cash Deposit 7228                               NA                  3                   82                  Narammala                                           239,000.00             36,100,295.00
+30/09/2026  CA Cash Deposit 108981 11775                       NA                  48                  12                  Kurunegala                                           10,500.00             36,100,295.00
+30/09/2026  CA Cash Deposit 108982 11776                       NA                  49                  12                  Kurunegala                                           11,000.00             36,111,295.00
+30/09/2026  CA Cash Deposit 070591/9857                        NA                  15                  24                  Chilaw                                              104,600.00             36,215,895.00
+30/09/2026  CA Cash Deposit 104591/19693                       NA                  38                  193                 Ridigama                                             47,000.00             36,262,895.00
+30/09/2026  CA Cash Deposit 787966/2261                        NA                  11                  12                  Kurunegala                                            1,500.00             36,264,395.00
+30/09/2026  CA Cash Deposit 5303/016693                        NA                  36                  172                 Bingiriya                                            92,500.00             36,356,895.00
+30/09/2026  CA Cash Deposit NW/SD/G/26/2928      50/CN/2026/29 NA                  34                  226                 Kurunegala Maliyadev                                  6,900.00             36,363,795.00
+30/09/2026  CA Cash Deposit 099270/4440                        NA                  12                  12                  Kurunegala                                           12,500.00             36,376,295.00
+30/09/2026  CA Cash Deposit 099271/4438                        NA                  13                  12                  Kurunegala                                           71,000.00             36,447,295.00
+30/09/2026  CA Cash Deposit 099272/4441                        NA                  14                  12                  Kurunegala                                           19,000.00             36,466,295.00
+30/09/2026  CA Cash Deposit 101724 9541                        NA                  19                  9                   Puttlam                                               1,500.00             36,466,295.00
+30/09/2026  CA Cash Deposit 101723 9542                        NA                  20                  9                   Puttlam                                               1,500.00             36,467,795.00
+30/09/2026  CA Cash Deposit 103255/176                         NA                  53                  24                  Chilaw                                                6,500.00             36,474,295.00
+30/09/2026  CA Cash Deposit 103256/177                         NA                  54                  24                  Chilaw                                                9,000.00             36,483,295.00
+30/09/2026  CA Cash Deposit 104969/175                         NA                  55                  24                  Chilaw                                                8,000.00             36,491,295.00
+30/09/2026  CA Cash Deposit 103257/178                         NA                  56                  24                  Chilaw                                                4,000.00             36,495,295.00
+30/09/2026  CA Cash Deposit 085329/2185                        NA                  40                  124                 Nikaweratiya                                         99,000.00             36,594,295.00
+30/09/2026  CA Cash Deposit 085331/2180                        NA                  41                  124                 Nikaweratiya                                         23,000.00             36,617,295.00
+30/09/2026  CA Cash Deposit 085327/2177                        NA                  42                  124                 Nikaweratiya                                         19,000.00             36,636,295.00
+30/09/2026  CA Cash Deposit 7452                               NA                  18                  334                 Kurunegala Ethugalpu                                 12,000.00             36,648,295.00
+30/09/2026  CA Cash Deposit 7452                               NA                  19                  334                 Kurunegala Ethugalpu                                 12,000.00             36,648,295.00
+30/09/2026  CA Cash Deposit 085332/2173                        NA                  43                  124                 Nikaweratiya                                         15,000.00             36,663,295.00
+30/09/2026  CA Cash Deposit 085330/2160                        NA                  44                  124                 Nikaweratiya                                         31,000.00             36,694,295.00
+30/09/2026  CA Cash Deposit 109021/138                         NA                  36                  226                 Kurunegala Maliyadev                                 19,000.00             36,713,295.00
+30/09/2026  CA Cash Deposit 787938/934                         NA                  37                  226                 Kurunegala Maliyadev                                 39,000.00             36,752,295.00
+30/09/2026  CA Cash Deposit 109237/5592                        NA                  17                  12                  Kurunegala                                           19,000.00             36,771,295.00
+30/09/2026  CA Cash Deposit 085818/1584                        NA                  46                  124                 Nikaweratiya                                          7,000.00             36,778,295.00
+30/09/2026  CA Cash Deposit 099413 504                         NA                  49                  12                  Kurunegala                                           31,000.00             36,809,295.00
+30/09/2026  CA Cash Deposit 099414 505                         NA                  50                  12                  Kurunegala                                            1,500.00             36,810,795.00
+30/09/2026  CA Cash Deposit 099415 511                         NA                  51                  12                  Kurunegala                                            8,000.00             36,818,795.00

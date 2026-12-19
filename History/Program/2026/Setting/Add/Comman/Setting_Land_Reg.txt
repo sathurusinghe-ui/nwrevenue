@@ -1,0 +1,104 @@
+
+Log to Land Reg Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:27:05
+
+
+ Land Reg Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:27:45 
+ : 
+0 -	 0. This Page HL>>	Land Reg Page in Web Site					වෙබ් අඩවියේ ඉඩම් රෙජිස්ට්‍රාර් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+------------------------------------------------------------------- 
+Log to Land Reg Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-12 - 05:54:57
+
+
+ Land Reg Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-12 - 05:58:43 
+ : 
+0 -	 0. This Page HL>>	Land Reg Page in Web Site					වෙබ් අඩවියේ ඉඩම් රෙජිස්ට්‍රාර් විස්තර සැකසුම්										
+1 -	 1. Land Reg  Details>>	Land Reg Details					ඉඩම් රෙජිස්ට්‍රාර් විස්තර										
+2 -	 2.Name of Land Reg>>	Name of Land Reg					ඉඩම් රෙජිස්ට්‍රාර්										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+------------------------------------------------------------------- 
+
+
+ Land Reg Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-12 - 05:59:08 
+ : 
+0 -	 0. This Page HL>>	Land Reg Page in Web Site					වෙබ් අඩවියේ ඉඩම් රෙජිස්ට්‍රාර් විස්තර සැකසුම්										
+1 -	 1. Land Reg  Details>>	Land Reg Details					ඉඩම් රෙජිස්ට්‍රාර් විස්තර										
+2 -	 2.Name of Land Reg>>	Name of Land Reg					ඉඩම් රෙජිස්ට්‍රාර්										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6.>>																
+7 -	 7.>>																
+8 -	 8.>>																
+9 -	 9.>>																
+------------------------------------------------------------------- 
+Log to Land Reg Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-13 - 10:56:49
+
+
+ Land Reg Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-13 - 10:57:37 
+ : 
+0 -	 0. This Page HL>>	Land Reg Page in Web Site					වෙබ් අඩවියේ ඉඩම් රෙජිස්ට්‍රාර් විස්තර සැකසුම්										
+1 -	 1. Land Reg  Details>>	Land Reg Details					ඉඩම් රෙජිස්ට්‍රාර් විස්තර										
+2 -	 2.Name of Land Reg>>	Name of Land Reg					ඉඩම් රෙජිස්ට්‍රාර්										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8.>>																
+9 -	 9.>>																
+------------------------------------------------------------------- 
+
+
+ Land Reg Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-13 - 11:01:46 
+ : 
+0 -	 0. This Page HL>>	Land Reg Page in Web Site					වෙබ් අඩවියේ ඉඩම් රෙජිස්ට්‍රාර් විස්තර සැකසුම්										
+1 -	 1. Land Reg  Details>>	Land Reg Details					ඉඩම් රෙජිස්ට්‍රාර් විස්තර										
+2 -	 2.Name of Land Reg>>	Name of Land Reg					ඉඩම් රෙජිස්ට්‍රාර්										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+------------------------------------------------------------------- 
+
+
+ Land Reg Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-13 - 11:24:51 
+ : 
+0 -	 0. This Page HL>>	Land Reg Page in Web Site					වෙබ් අඩවියේ ඉඩම් රෙජිස්ට්‍රාර් විස්තර සැකසුම්										
+1 -	 1. Land Reg  Details>>	Land Reg Details					ඉඩම් රෙජිස්ට්‍රාර් විස්තර										
+2 -	 2.Name of Land Reg>>	Name of Land Reg					ඉඩම් රෙජිස්ට්‍රාර්										
+3 -	 3. Enter New Land Reg>>	Enter New Land Reg					නව ඉඩම් රෙජිස්ට්‍රාර් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Land Reg  No>>	Land Reg  No					ඉඩම් රෙජිස්ට්‍රාර්  අංකය										
+6 -	 6. Province>>	Province					පළාත										
+7 -	 7. District>>	District					දිස්ත්‍රික්කය										
+8 -	 8. Land Reg No>>	Land Reg No					ඉඩම් රෙජි. අංකය										
+9 -	 9. Land Reg Name>>	Land Reg Name					ඉඩම් රෙජි. නම										
+10 -	 10. Land Reg Address>>	Land Reg Address					ඉඩම් රෙජි. ලිපිනය										
+11 -	 11. Land Reg Tel>>	Land Reg Tel					ඉඩම් රෙජි. දුරකතන										
+12 -	 12. Land Reg Email>>	Land Reg Email					ඉඩම් රෙජි. විද්‍යුත් තැපෑල										
+13 -	 13. Land Reg Head>>	Land Reg Head					ඉඩම් රෙජි. කාර්යාල ප්‍රධානියා										
+------------------------------------------------------------------- 
+Log to Land Reg Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-24 - 04:44:39

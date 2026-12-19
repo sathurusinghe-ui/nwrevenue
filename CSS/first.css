@@ -1,0 +1,299 @@
+<style>
+    body {font-family: Arial, Helvetica, sans-serif; background-color: #f1f1f1;}
+ /* පොදු මෝස්තර */
+        .container {
+            padding: 16px;
+            width: 95%;
+            max-width: 800px;
+            margin: auto;
+            background-color: #ffffff;
+            border-radius: 8px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+
+        /* INPUT සහ SELECT මූලද්‍රව්‍ය රවුම් හැඩයට */
+        input[type="text"],
+            [type="number"],
+            select,
+            input[list] {
+            width: 100%;
+            padding: 12px 15px;
+            margin: 4px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            border-radius: 20px; /* රවුම් හැඩය */
+            outline: none;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+        
+        input[type="date"] {
+            width: 30%;
+            padding: 12px 15px;
+            margin: 4px 0;
+            display: inline-block;
+            border: 1px solid #ccc;
+            box-sizing: border-box;
+            border-radius: 20px; /* රවුම් හැඩය */
+            outline: none;
+            font-size: 16px;
+            transition: border-color 0.3s ease;
+        }
+        /* 💡 පෙනුම තවත් වර්ධනය කරගැනීමට (Optional): User ක්ලික් කළ විට (Focus) බෝඩර් එක නිල් පැහැ ගැන්වීමට */
+        input[type="text"]:focus, 
+            select:focus,
+            input[list]:focus,
+            input[type="number"]:focus, 
+            input[type="date"]:focus {
+                border-color: #007bff; /* ඔබේ පද්ධතියට ගැලපෙන Theme වර්ණයක් දිය හැක */
+                box-shadow: 0 0 5px rgba(0, 123, 255, 0.2);
+        }
+        
+        .form-group {
+    display: flex;
+    flex-direction: row; /* පරිගණක තිර සඳහා පැත්තෙන් පැත්තට */
+    margin-bottom: 15px;
+    align-items: flex-start;
+}
+
+.label-cell {
+    width: 25%; /* පරිගණකයේදී මාතෘකාවට වෙන් වන ඉඩ */
+    font-weight: bold;
+    padding-top: 4px;
+}
+
+.label-subhead {
+    width: 100%; /* පරිගණකයේදී මාතෘකාවට වෙන් වන ඉඩ */
+    font-weight: bold;
+    font-size: 20px;
+    padding-top: 2px;
+    color: #007bff;
+}
+
+/* Input boxes එක පෙළට තබා ගැනීමට container එකක් */
+.input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px; /* input boxes අතර පරතරය */
+    width: 75%;
+}
+
+.input-cell {
+    position: relative;
+    flex: 1; /* සියලුම input boxes වලට සමාන පළලක් ලබා දීම */
+}
+
+input[type=text]:required:not(:placeholder-shown):invalid,
+input[type=text]:required:invalid:focus-within {
+    border: 2px solid #ff4d4d;
+    background-color: #fff5f5;
+}
+
+select:required:not(:focus):invalid,
+select:required:invalid:focus-within {
+    border: 2px solid #ff4d4d;
+    background-color: #fff5f5;
+}
+
+/* ⚠️ "Required" දෝෂ පණිවිඩය (Error Message) මුලින්ම සඟවා තැබීම */
+.error-msg {
+    color: #ff4d4d;
+    font-size: 13px;
+    margin-top: 5px;
+    margin-left: 10px;
+    display: none; /* මුලින්ම සඟවා ඇත */
+    font-weight: bold;
+}
+
+input[type=text]:required:not(:placeholder-shown):invalid + .error-msg {
+    display: block;
+}
+select:required:not(:focus):invalid + .error-msg {
+    display: block;
+}
+
+.error { color: red; }
+
+    /* Tab Navigation Structure */
+    .tab-container {
+        width: 95%;
+        margin-top: 15px;
+        background: #fdfdfd;
+        border: 1px solid #ddd;
+        border-radius: 6px;
+        padding: 15px;
+    }
+    .tab-buttons {
+        display: flex;
+        gap: 5px;
+        border-bottom: 2px solid #660050;
+        margin-bottom: 15px;
+        padding-bottom: 5px;
+    }
+    .tab-btn {
+        background: #f1f1f1;
+        border: 1px solid #ccc;
+        border-bottom: none;
+        padding: 8px 16px;
+        cursor: pointer;
+        font-weight: bold;
+        color: #333;
+        border-radius: 4px 4px 0 0;
+        transition: 0.2s;
+    }
+    .tab-btn:hover {
+        background: #e2e2e2;
+    }
+    .tab-btn.active {
+        background: #660050;
+        color: white;
+        border-color: #660050;
+    }
+    .tab-content-panel {
+        display: none;
+    }
+    .tab-content-panel.active {
+        display: block;
+        animation: fadeIn 0.3s ease;
+    }
+    @keyframes fadeIn {
+        from { opacity: 0; } to { opacity: 1; }
+    }
+
+/* 📱 කුඩා උපකරණ (ජංගම දුරකථන) සඳහා විශේෂ මෝස්තර */
+@media screen and (max-width: 768px) {
+    .form-group {
+        flex-direction: column; /* මාතෘකාව සහ input container එක උඩ සහ යට පේළි වලට හැරවීම */
+    }
+
+    .label-cell {
+        width: 100%; /* පළමු පේළියේ සම්පූර්ණ ඉඩ ලබා ගැනීම */
+        margin-bottom: 5px;
+    }
+
+    .input-container {
+        flex-direction: column; /* Input boxes 3ම එකිනෙකට යටින් පේළි ගැස්වීම */
+        width: 100%;
+        gap: 8px;
+    }
+    
+    .input-cell {
+        width: 100%;
+    }
+}
+        
+        
+        
+        
+        
+        
+button {
+  background-color: #04AA6D;
+  color: white;
+  padding: 14px 20px;
+  margin: 8px 0;
+  border: none;
+  cursor: pointer;
+  width: 100%;
+}
+
+button:hover {
+  opacity: 0.8;
+}
+
+.buttonnext {
+    background-color: #007bff;  /* බටන් එකේ පසුබිම් වර්ණය (Blue) */
+    color: white;               /* අකුරු වල වර්ණය */
+}
+
+/* මවුස් එක බටනය උඩට ගෙන ගිය විට (Hover Effect) */
+.buttonnext:hover {
+    background-color: #0056b3;  /* මවුස් එක තැබූ විට තද නිල් පැහැ වීම */
+}
+
+.loginbtn {
+  width: auto;
+  padding: 10px 18px;
+  background-color: #32CD32;
+  margin: auto;
+}
+.cancelbtn {
+  width: auto;
+  padding: 10px 18px;
+  background-color: #f44336;
+}
+
+.imgcontainer {
+  text-align: center;
+  margin: 24px 0 12px 0;
+}
+
+img.avatar {
+  width: 30%;
+  border-radius: 50%;
+}
+
+
+span.psw {
+  float: right;
+  padding-top: 16px;
+}
+
+/* Change styles for span and cancel button on extra small screens */
+@media screen and (max-width: 400px) {
+  span.psw {
+     display: block;
+     float: none;
+  }
+  .cancelbtn {
+     width: 100%;
+  }
+}
+
+#StafSi {background-image: linear-gradient(#ffffff,#99ffeb);}
+
+
+.error {
+    color: #FF0000;
+    font-size: 16px;
+}
+
+
+/* The message box is shown when the user clicks on the password field */
+#message {
+  display:none;
+  background: #f1f1f1;
+  color: #000;
+  position: relative;
+  padding: 0px;
+  margin-top: 0px;
+}
+
+#message p {
+  padding: 0px 0px;
+  font-size: 16px;
+}
+
+/* Add a green text color and a checkmark when the requirements are right */
+.valid {
+  color: green;
+}
+
+.valid:before {
+  position: relative;
+  left: -15px;
+  content: "✔";
+}
+
+/* Add a red text color and an "x" when the requirements are wrong */
+.invalid {
+  color: red;
+}
+
+.invalid:before {
+  position: relative;
+  left: -15px;
+  content: "✖";
+}
+</style>

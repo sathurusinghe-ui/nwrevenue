@@ -1,0 +1,31 @@
+
+Log to Bank File Upload Insert : sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-18 - 05:03:36 - Bank Cer No OR Pay in Slip No - 6002262000000188 - Dept Pay in Slip No - 26/500000 - Bank Date - 2026-09-30 - Bank - PB - Bank Branch - 28 - Amount Rs - 4000
+Send SMS To: 0718296331 - SMS: Dear Sir/Madam,
+Cert. No:6002262000000188
+Deed or Inst. No:8387
+Amt.:Rs.4,000.00
+Paid Date:2026-09-30
+more t.slprd.com/7cbbc409ec990f19c78c75bd1e06f215 - DT: 2026-10-18 - 05:03:36
+Send Email To : sathurusinghe@gmail.com - Email: 
+												<html>
+												<head>
+												<title>HTML email</title>
+												</head>
+												<body>
+												<img src='https://localhost/Icon/forgotpassword.jpg' alt='Avatar' class='avatar'>
+												<p>Welcome to North Western Revenue Family</p>
+												<p>Your StampDuty Payment Details.</p>
+												<br>Bank Certificate or Pay_in_Slip No - 6002262000000188<br>
+												<br>Amount-Rs. 4000
+												<br>Paid Date - 2026-09-30
+												<br>Instrument No.- 8387
+												<br>Instrument Date - 2023-07-18<br>FileNo - SDD/08/25/2251<br>Charge No - 208/26/1<br>Dept Slip No - 26/500000
+												<br><br>Thank You
+												<br><br>Provincial Revenue Department
+												</body>
+												</html> - DT: 2026-10-18 - 05:03:39
+Send API To : http://nw.slprd.com/api - Succss: success - DT: 2026-10-18 - 05:03:46
+Log to Bank Certificate Details Checked 2nd Copy: sathurusinghesup@gmail.com  Bank Certificate No : 6002262000000188 by :  - IP: No IP - CN -  - Con - - - DT: 2026-10-20 - 04:28:06
+Log to Bank Certificate Details Checked 2nd Copy: sathurusinghesup@gmail.com  Bank Certificate No : 6002262000000188 by :  - IP: No IP - CN -  - Con - - - DT: 2026-10-20 - 04:29:10
+Log to Bank Certificate Details Checked 2nd Copy: sathurusinghesup@gmail.com  Bank Certificate No : 6002262000000188 by :  - IP: No IP - CN -  - Con - - - DT: 2026-10-20 - 04:29:13
+Log to Bank Certificate Details Checked 2nd Copy: sathurusinghesup@gmail.com  Bank Certificate No : 6002262000000188 by :  - IP: No IP - CN -  - Con - - - DT: 2026-10-22 - 04:20:19

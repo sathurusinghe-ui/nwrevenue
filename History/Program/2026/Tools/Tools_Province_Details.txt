@@ -1,0 +1,195 @@
+
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 1
+Province Code : WP
+Province Name : බස්නාහිර පළාත Western Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 04
+Province Code : NP
+Province Name : උතුරු පළාත வடக்கு மாகாணம்Northern Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 06
+Province Code : NW
+Province Name : වයඹ පළාත வட மேற்கு மாகாணம்North Western Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 02
+Province Code : CP
+Province Name : මධ්‍යම පළාත மத்திய மாகாணம்Central Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 05
+Province Code : EP
+Province Name : නැගෙනහිර පළාත கிழக்கு மாகாணம்Eastern Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 01
+Province Code : WP
+Province Name : බස්නාහිර පළාත மேற்கு மாகாணம்Western Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 03
+Province Code : SP
+Province Name : දකුණු පළාත தென் மாகாணம்Southern Province
+Province Web : https://notary.spprd.lk/Login/home.php
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 09
+Province Code : SG
+Province Name : සබරගමුව පළාත சபரகமுவ மாகாணம்Sabaragamuwa Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 08
+Province Code : UP
+Province Name : ඌව පළාත ஊவா மாகாணம்Uva Province
+Province Web : 
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: No IP - CN -  - Con - - - DT:  -  
+ : 
+Province No : 07
+Province Code : NC
+Province Name : උතුරු මැද පළාත வட மத்திய மாகாணம்North Central Province
+Province Web : rmis.nc.gov.lk
+------------------------------------------------------------------- 
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-24 - 19:37:07
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:15:48
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT:  -  
+ : 
+Province No : 01
+Province Code : WP
+Province Name : බස්නාහිර පළාත மேற்கு மாகாணம்Western Province
+Province Web : 
+------------------------------------------------------------------- 
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:52:19
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:56:37
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:56:39
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:57:48
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:58:46
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:58:47
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:58:48
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 16:58:48
+Log to Insert Province Details: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 17:00:06
+Log to Export Province Details CSV File: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 17:04:58
+Log to Export Province Details CSV File: sathurusinghesup@gmail.com si by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 17:05:47
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-28 - 20:07:02
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT:  -  
+ : 
+Province No : 03
+Province Code : SP
+Province Name : දකුණු පළාත தென் மாகாணம்Southern Province
+Province Web : https://notary.spprd.lk/Login/home.php
+Province API Path : https://notary.spprd.lk/API
+Province Bank Cert Prefix : 3001
+Province Def Slip Prefix : 3002
+------------------------------------------------------------------- 
+Log to Export Province Details CSV File: sathurusinghesup@gmail.com en by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-28 - 20:29:12
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT:  -  
+ : 
+Province No : 06
+Province Code : NW
+Province Name : වයඹ පළාත வட மேற்கு மாகாணம்North Western Province
+Province Web : 
+Province API Path : https://notary.nwrevenue.lk/API
+Province Bank Cert Prefix : 6001
+Province Def Slip Prefix : 6002
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT:  -  
+ : 
+Province No : 06
+Province Code : NW
+Province Name : වයඹ පළාත வட மேற்கு மாகாணம்North Western Province
+Province Web : https://notary.nwrevenue.lk
+Province API Path : https://notary.nwrevenue.lk/API
+Province Bank Cert Prefix : 6001
+Province Def Slip Prefix : 6002
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT:  -  
+ : 
+Province No : 03
+Province Code : SP
+Province Name : දකුණු පළාත தென் மாகாணம்Southern Province
+Province Web : https://notary.spprd.lk/Login/home.php
+Province API Path : https://stampduty.spprd.lk/API
+Province Bank Cert Prefix : 3001
+Province Def Slip Prefix : 3002
+------------------------------------------------------------------- 
+
+
+ New Province Details Insert: sathurusinghesup@gmail.com en 
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT:  -  
+ : 
+Province No : 03
+Province Code : SP
+Province Name : දකුණු පළාත தென் மாகாணம்Southern Province
+Province Web : https://notary.spprd.lk/Login/home.php
+Province API Path : https://stampduty.spprd.lk/api
+Province Bank Cert Prefix : 3001
+Province Def Slip Prefix : 3002
+------------------------------------------------------------------- 
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-11 - 04:34:28
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-13 - 03:30:38
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-13 - 03:56:22
+Log to Insert Province Details: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-13 - 19:20:21

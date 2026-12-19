@@ -1,0 +1,51 @@
+
+
+
+ Control Account Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-06 - 04:09:47 
+ : 
+0 -	 0. This Page HL>>	Control Account Details Page in Web Site					වෙබ් අඩවියේ පාලන ගිණුෙම් විස්තර සැකසුම්										
+1 -	 1.  Bank Details>>	Control Account					පාලන ගිණුෙම් විස්තර										
+2 -	 2. Name of Bank>>	Name of Bank					බැංකුෙව් නම										
+3 -	 3. Enter New Bank>>	Enter New Bank					නව බැංකුවක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Bank Code>>	Bank Code					බැංකු කේතය										
+6 -	 6. Bank Branch Details>>	Bank Branch Details					බැංකු ශාඛා විස්තර										
+7 -	 7. Bank Branch Name>>	Bank Branch Name					බැංකු ශාඛාෙව් නම										
+8 -	 8. Enter New Bank Branch>>	Enter New Bank Branch					නව බැංකු ශාඛාවක් එක් කරන්න										
+9 -	 9. Bank Branch Code>>	Bank Branch Code					බැංකු ශාඛාෙව් ෙක්තය										
+------------------------------------------------------------------- 
+
+
+ Control Account Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-06 - 04:25:42 
+ : 
+0 -	 0. This Page HL>>	Control Account Details Page in Web Site					වෙබ් අඩවියේ පාලන ගිණුෙම් විස්තර සැකසුම්										
+1 -	 1.  Bank File Upload>>	Bank File Upload					බැංකු ෙගානු උඩුගත කිරීම										
+2 -	 2. Account No>>	Account No					ගිණුම් අංකය										
+3 -	 3.Account No1>>	012-1001-6-0415994					012-1001-6-0415994					012-1001-6-0415994					
+4 -	 4. Account No 2>>	96425494					96425494					96425494					
+5 -	 5. Account No 3>>																
+6 -	 6.Account No 4>>																
+7 -	 7. Account No 5>>																
+8 -	 8. Bank Date>>	Bank Date					බැංකු දිනය										
+9 -	 9.File (.text or .csv)>>	File (.text or .csv)					ෙගානුව (text or csv )										
+------------------------------------------------------------------- 
+
+
+ Control Account Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-06 - 04:37:39 
+ : 
+0 -	 0. This Page HL>>	Control Account Details Page in Web Site					වෙබ් අඩවියේ පාලන ගිණුෙම් විස්තර සැකසුම්										
+1 -	 1.  Bank File Upload>>	Bank File Upload					බැංකු ෙගානු උඩුගත කිරීම										
+2 -	 2. Account No>>	Account No					ගිණුම් අංකය										
+3 -	 3.Pl. Select Account No>>	Pl. Select Account No					ගිණුම් අංකය ෙතා්රන්න										
+4 -	 4. Account No 1>>	012100160415994					012100160415994					012100160415994					
+5 -	 5. Account No 1>>	96425494					96425494					96425494					
+6 -	 6.Account No 3>>																
+7 -	 7. Account No 4>>																
+8 -	 8. Account No 5>>																
+9 -	 9.Account No 6>>																
+10 -	 10. Bank Date>>	Bank Date					බැංකු දිනය										
+11 -	 11. File (.text or .csv)>>	File (.text or .csv)					ෙගානුව (text or csv )										
+------------------------------------------------------------------- 

@@ -1,0 +1,31 @@
+
+
+
+ New User Type Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 19:14:02 
+ : 
+0 -	 PHead>>	User Type	පරිශීලක වර්ගය	
+1 -	 LAW>>	Notary	නොතාරිස්වරු	
+2 -	 DeptSup>>	Department Supper User	දෙපාර්තමේන්තු ප්‍රධාන පරිශීලක	
+3 -	 DeptAdm>>	Department Admin User	දෙපාර්තමේන්තු විධායක පරිශීලක	
+4 -	 DeptOff>>	Department User	දෙපාර්තමේන්තු පරිශීලක	
+5 -	 LandAdm>>	Land Reg Admin User	ඉඩම් රෙජිස්ට්‍රාර් විධායක පරිශීලක	
+6 -	 LandOff>>	Land Reg User	ඉඩම් රෙජිස්ට්‍රාර්ක පරිශීලක	
+7 -	 LGAOff>>	LGA User	පළාත් පාලන පරිශීලක	
+8 -	 CSOff>>	CS User	ප්‍රධාන ලේකම් පරිශීලක	
+------------------------------------------------------------------- 
+
+
+ New User Type Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 19:14:16 
+ : 
+0 -	 PHead>>	User Type	පරිශීලක වර්ගය	
+1 -	 LAW>>	Notary	නොතාරිස්වරු	
+2 -	 DeptSup>>	Department Supper User	දෙපාර්තමේන්තු ප්‍රධාන පරිශීලක	
+3 -	 DeptAdm>>	Department Admin User	දෙපාර්තමේන්තු විධායක පරිශීලක	
+4 -	 DeptOff>>	Department User	දෙපාර්තමේන්තු පරිශීලක	
+5 -	 LandAdm>>	Land Reg Admin User	ඉඩම් රෙජිස්ට්‍රාර් විධායක පරිශීලක	
+6 -	 LandOff>>	Land Reg User	ඉඩම් රෙජිස්ට්‍රාර්ක පරිශීලක	
+7 -	 LGAOff>>	LGA User	පළාත් පාලන පරිශීලක	
+8 -	 CSOff>>	CS User	ප්‍රධාන ලේකම් පරිශීලක	
+------------------------------------------------------------------- 

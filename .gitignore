@@ -1,0 +1,25 @@
+﻿.env
+*.sql
+*.sql.gz
+*.bak
+*.log
+vendor/
+node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+
+# Database dumps & backups
+*.sql
+*.sql.gz
+*.bak
+
+# Logs & cache
+*.log
+logs/
+tmp/
+cache/

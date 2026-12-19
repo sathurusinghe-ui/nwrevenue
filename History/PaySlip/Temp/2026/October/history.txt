@@ -1,0 +1,344 @@
+
+
+Pay-in-Certificate ID : 88
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-17 - 05:49:06
+Taxpayer Name : DAHANAYAKA ATHUKORALAGE PATHMA SHYAMALEE දහනායක අතුකෝරලගේ පත්මා ශ්‍යාමලී 
+Taxpayer Add : No 320B, D.S. Rajapaksha Mawatha, Eththiligoda, 
+Taxpayer Mob No : 0718296331
+Taxpayer Email : sathurusinghe@gmail.com
+Deed Notary : DAHANAYAKA ATHUKORALAGE PATHMA SHYAMALEE දහනායක අතුකෝරලගේ පත්මා ශ්‍යාමලී (2/8/18/7727)
+Deed Notary Add : No 320B, D.S. Rajapaksha Mawatha, Eththiligoda, 
+Deed Notary Mob : 0718296331
+Deed Notary Email : sathurusinghe@gmail.com
+Deed No : 11694
+Deed Date : 2026-10-15
+Deed Type : DT002
+
+Pay-in-Certificate ID : 88
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-17 - 05:50:40
+Gtor NIC : 727342230v
+Gtor Name : Premium International Plantations (Pvt) Ltd
+Gtor Add : No:161, Danister De Silva Mawatha, Colombo 09
+Gtor Tel : 0773294949
+Gtor Mob : 0773294949
+Gtor Email : wathsalapinnaduwahewa@gmail.com
+
+Pay-in-Certificate ID : 88
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-17 - 05:50:45
+Gtee NIC : 946931900V
+Gtee Name : සජිනි සඳුපමා ඩයස් හේවාපතිරණ මයා
+Gtee Add : කලුගෙදර වත්ත, තොටුපල පාර, හිත්තැටිය මැද, මාතර
+
+Pay-in-Certificate ID : 88
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-17 - 05:51:16
+GS Div : 0803259C - 259C අ‍ඹේවෙල Ambewela அம்பேவெல
+PC : 03 - Southern Province දකුණු පළාත தென் மாகாணம்
+Dist : 08 - Mathara මාතර மாதற
+LGA : MTA15 - Pitabeddara Pradeshiya Sabha පිටබැද්දර ප්‍රාදේශීය සභාව 
+Village : අලවත්ත
+Land Name : ssB
+Land Size P : 10.000006
+
+Pay-in-Certificate ID : 88
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-17 - 05:51:36
+Consideration : 750000
+SD : 29000
+SD Letter: විසි නවදහස
+Pay Methord : cash
+
+Pay-in-Certificate ID : 88
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-17 - 05:51:36
+SQL : INSERT INTO Pay_Slip_2026 (
+        PaySlip_SerialNo, PaySlipSerial, PreReg, Written, TaxPayerShortName, TaxPayerNIC, TaxPayerName, 
+        TaxPayerAdd1, TaxPayerAdd2, TaxPayerAdd3, TaxPayerTelNo, TaxPayerMobNo, TaxPayerEmail, 
+        GtorNIC, GtorName, GtorAdd1, GtorAdd2, GtorAdd3, GtorTel, GtorMob, GtorEmail, 
+        GteeNIC, GteeName, GteeAdd1, GteeAdd2, GteeAdd3, GteeTel, GteeMob, GteeEmail, 
+        PriorRegLandReg, PriorRegTitle, PriorRegNotName1, PriorRegDeedNo1, PriorRegDeedDate1, PriorRegTitleCerNo, 
+        NotaryCode, DeedNotary, DeedNotaryAddress, DeedNotaryMob, DeedNotaryEmail, DeedNo, DeedDate, 
+        TitleCerNo, TitleMapNo, TitleZoneNo, TitleLotNo, PC, Dist, Paththu, DSDiv, LGA, GSDiv, Village, LandName, 
+        LandSizeA, LandSizeR, LandSizeP, LandSizeH, LandSizeO, LandSizeU, LandDet, 
+        SurCode, SurName, SurDate, SurPlanNo, MapNo, ParcelNo, ZoneNo, LotNo,  
+        North, East, South, West, Zenith, Nadir, DeedType, LandValue, Tax, Pen, StampDuty, StampDutyLetter, 
+        PaidDate, PaidBank, PaidBranch, PaidMethod, AddLoger, AddDate, AddTime
+    ) VALUES (
+        ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?,
+        ?, ?, ?, ?, ?, ?, ?
+    )
+Parameters : Array
+(
+    [0] => 2/8/18/7727_11694
+    [1] => 2/8/18/7727_11694
+    [2] => 
+    [3] => 
+    [4] => 
+    [5] => 
+    [6] => DAHANAYAKA ATHUKORALAGE PATHMA SHYAMALEE දහනායක අතුකෝරලගේ පත්මා ශ්‍යාමලී 
+    [7] => No 320B, D.S. Rajapaksha Mawatha, Eththiligoda, 
+    [8] => 
+    [9] => 
+    [10] => 
+    [11] => 0718296331
+    [12] => sathurusinghe@gmail.com
+    [13] => 727342230v
+    [14] => Premium International Plantations (Pvt) Ltd
+    [15] => No:161
+    [16] => Danister De Silva Mawatha
+    [17] => Colombo 09
+    [18] => 0773294949
+    [19] => 0773294949
+    [20] => wathsalapinnaduwahewa@gmail.com
+    [21] => 946931900V
+    [22] => සජිනි සඳුපමා ඩයස් හේවාපතිරණ මයා
+    [23] => කලුගෙදර වත්ත
+    [24] => තොටුපල පාර
+    [25] => හිත්තැටිය මැද, මාතර
+    [26] => 
+    [27] => 
+    [28] => 
+    [29] => 
+    [30] => 
+    [31] => 
+    [32] => 
+    [33] => 
+    [34] => 
+    [35] => 2/8/18/7727
+    [36] => DAHANAYAKA ATHUKORALAGE PATHMA SHYAMALEE දහනායක අතුකෝරලගේ පත්මා ශ්‍යාමලී 
+    [37] => No 320B, D.S. Rajapaksha Mawatha, Eththiligoda, 
+    [38] => 0718296331
+    [39] => sathurusinghe@gmail.com
+    [40] => 11694
+    [41] => 2026-10-15
+    [42] => 
+    [43] => 
+    [44] => 
+    [45] => 
+    [46] => 03
+    [47] => 08
+    [48] => 
+    [49] => 
+    [50] => MTA15
+    [51] => 0803259C
+    [52] => අලවත්ත
+    [53] => ssB
+    [54] => 
+    [55] => 
+    [56] => 10.000006
+    [57] => 
+    [58] => 
+    [59] => 
+    [60] => 
+    [61] => 
+    [62] => 
+    [63] => 
+    [64] => 
+    [65] => 
+    [66] => 
+    [67] => 
+    [68] => 
+    [69] => 
+    [70] => 
+    [71] => 
+    [72] => 
+    [73] => 
+    [74] => 
+    [75] => DT002
+    [76] => 750000
+    [77] => 
+    [78] => 
+    [79] => 29000
+    [80] => විසි නවදහස
+    [81] => 
+    [82] => 
+    [83] => 
+    [84] => cash
+    [85] => sathurusinghesup@gmail.com
+    [86] => 2026-10-17
+    [87] => 05:51:36
+)
+
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:40:11
+Taxpayer Name : Bodara Gamage Wimalasiri Lional බෝදර ගමගේ විමලසිරි ලයනල්
+Taxpayer Add : අංක 50/21, පැරණි කැස්බෑව පාර, කඩුවෙල පාර, මාලබේ
+Taxpayer Mob No : 0773219447
+Taxpayer Email : bodaragamallr@gmail.com
+Deed Notary : Bodara Gamage Wimalasiri Lional බෝදර ගමගේ විමලසිරි ලයනල්(2/7/12/13236)
+Deed Notary Add : අංක 50/21, පැරණි කැස්බෑව පාර, කඩුවෙල පාර, මාලබේ
+Deed Notary Mob : 0773219447
+Deed Notary Email : bodaragamallr@gmail.com
+Deed No : 8856
+Deed Date : 2026-10-01
+Deed Type : DT002
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:40:25
+Gtor NIC : 651492012v
+Gtor Name : කපිල සුරංග සතුරුසිංහb
+Gtor Add : No. 320B D. සැම්සන් රාජපක්ෂ මාවතb, ඇත්තිලිගොඩb, ගාල්ලb
+Gtor Tel : 0912242133
+Gtor Mob : 0718296331
+Gtor Email : sathurusinghe@gmail.com
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:40:25
+Gtor NIC : 727342230v
+Gtor Name : Premium International Plantations (Pvt) Ltd
+Gtor Add : No:161, Danister De Silva Mawatha, Colombo 09
+Gtor Tel : 0773294949
+Gtor Mob : 0773294949
+Gtor Email : wathsalapinnaduwahewa@gmail.com
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:40:31
+Gtee NIC : 946931900V
+Gtee Name : සජිනි සඳුපමා ඩයස් හේවාපතිරණ මයා
+Gtee Add : කලුගෙදර වත්ත, තොටුපල පාර, හිත්තැටිය මැද, මාතර
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:40:52
+GS Div : 09097 - 070 Agbopura අග්බෝපුර 
+PC : 03 - Southern Province දකුණු පළාත தென் மாகாணம்
+Dist : 09 - Hambanthota හම්බන්තොට அம்பாந்தோட்ட
+LGA : HTA03 - Lunugamwehera Pradeshiya Sabhawa ලුණුගම්වෙහෙර ප්‍රාදේශිය සභාව 
+Village : ss
+Land Name : ssB
+Land Size P : 12
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:41:07
+Consideration : 7850000
+SD : 313000
+SD Letter: තුන්සිය දහතුනදහස්
+Pay Date : 2026-10-24
+Pay Bank : BOC
+Pay Branch : Uyanwatta උයන්වත්ත
+Pay Methord : cash
+
+Pay-in-Certificate ID : 89
+Create Pay-in-Slip by : sathurusinghesup@gmail.com - IP: 172.18.0.1 - CN -  - Con - -- DT: 2026-10-18 - 05:41:07
+SQL : INSERT INTO Pay_Slip_2026 (
+        PaySlip_SerialNo, PaySlipSerial, PreReg, Written, TaxPayerShortName, TaxPayerNIC, TaxPayerName, 
+        TaxPayerAdd1, TaxPayerAdd2, TaxPayerAdd3, TaxPayerTelNo, TaxPayerMobNo, TaxPayerEmail, 
+        GtorNIC, GtorName, GtorAdd1, GtorAdd2, GtorAdd3, GtorTel, GtorMob, GtorEmail, 
+        GteeNIC, GteeName, GteeAdd1, GteeAdd2, GteeAdd3, GteeTel, GteeMob, GteeEmail, 
+        PriorRegLandReg, PriorRegTitle, PriorRegNotName1, PriorRegDeedNo1, PriorRegDeedDate1, PriorRegTitleCerNo, 
+        NotaryCode, DeedNotary, DeedNotaryAddress, DeedNotaryMob, DeedNotaryEmail, DeedNo, DeedDate, 
+        TitleCerNo, TitleMapNo, TitleZoneNo, TitleLotNo, PC, Dist, Paththu, DSDiv, LGA, GSDiv, Village, LandName, 
+        LandSizeA, LandSizeR, LandSizeP, LandSizeH, LandSizeO, LandSizeU, LandDet, 
+        SurCode, SurName, SurDate, SurPlanNo, MapNo, ParcelNo, ZoneNo, LotNo,  
+        North, East, South, West, Zenith, Nadir, DeedType, LandValue, Tax, Pen, StampDuty, StampDutyLetter, 
+        PaidDate, PaidBank, PaidBranch, PaidMethod, AddLoger, AddDate, AddTime
+    ) VALUES (
+        ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, 
+        ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?,
+        ?, ?, ?, ?, ?, ?, ?
+    )
+Parameters : Array
+(
+    [0] => 2/7/12/13236_8856
+    [1] => 2/7/12/13236_8856
+    [2] => 
+    [3] => 
+    [4] => 
+    [5] => 
+    [6] => Bodara Gamage Wimalasiri Lional බෝදර ගමගේ විමලසිරි ලයනල්
+    [7] => අංක 50/21, පැරණි කැස්බෑව පාර, කඩුවෙල පාර, මාලබේ
+    [8] => 
+    [9] => 
+    [10] => 
+    [11] => 0773219447
+    [12] => bodaragamallr@gmail.com
+    [13] => 651492012v
+    [14] => කපිල සුරංග සතුරුසිංහb
+    [15] => No. 320B D. සැම්සන් රාජපක්ෂ මාවතb
+    [16] => ඇත්තිලිගොඩb
+    [17] => ගාල්ලb
+    [18] => 0912242133
+    [19] => 0718296331
+    [20] => sathurusinghe@gmail.com
+    [21] => 946931900V
+    [22] => සජිනි සඳුපමා ඩයස් හේවාපතිරණ මයා
+    [23] => කලුගෙදර වත්ත
+    [24] => තොටුපල පාර
+    [25] => හිත්තැටිය මැද, මාතර
+    [26] => 
+    [27] => 
+    [28] => 
+    [29] => 
+    [30] => 
+    [31] => 
+    [32] => 
+    [33] => 
+    [34] => 
+    [35] => 2/7/12/13236
+    [36] => Bodara Gamage Wimalasiri Lional බෝදර ගමගේ විමලසිරි ලයනල්
+    [37] => අංක 50/21, පැරණි කැස්බෑව පාර, කඩුවෙල පාර, මාලබේ
+    [38] => 0773219447
+    [39] => bodaragamallr@gmail.com
+    [40] => 8856
+    [41] => 2026-10-01
+    [42] => 
+    [43] => 
+    [44] => 
+    [45] => 
+    [46] => 03
+    [47] => 09
+    [48] => 
+    [49] => 
+    [50] => HTA03
+    [51] => 09097
+    [52] => ss
+    [53] => ssB
+    [54] => 
+    [55] => 
+    [56] => 12
+    [57] => 
+    [58] => 
+    [59] => 
+    [60] => 
+    [61] => 
+    [62] => 
+    [63] => 
+    [64] => 
+    [65] => 
+    [66] => 
+    [67] => 
+    [68] => 
+    [69] => 
+    [70] => 
+    [71] => 
+    [72] => 
+    [73] => 
+    [74] => 
+    [75] => DT002
+    [76] => 7850000
+    [77] => 
+    [78] => 
+    [79] => 313000
+    [80] => තුන්සිය දහතුනදහස්
+    [81] => 2026-10-24
+    [82] => BOC
+    [83] => Uyanwatta උයන්වත්ත
+    [84] => cash
+    [85] => sathurusinghesup@gmail.com
+    [86] => 2026-10-18
+    [87] => 05:41:07
+)

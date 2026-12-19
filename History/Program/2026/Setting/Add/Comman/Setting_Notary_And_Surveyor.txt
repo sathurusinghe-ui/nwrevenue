@@ -1,0 +1,153 @@
+
+Log to Notary And Surveyor Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:39:44
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:39:56 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+------------------------------------------------------------------- 
+Log to Notary And Surveyor Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-22 - 03:37:16
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-22 - 03:39:11 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ ෙනාතාරිස් සහ මිනින්ෙදා්රු විස්තර සැකසුම්										
+1 -	 1. Surveyor Details>>	Surveyor Details					මිනින්ෙදා්රු විස්තර										
+2 -	 2.Surveyor Name>>	Surveyor Name					මිනින්ෙදා්රු නම										
+3 -	 3. Enter New Surveyor>>	Enter New Surveyor					නව මිනින්ෙදා්රුවකු ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+------------------------------------------------------------------- 
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-22 - 04:12:10 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ ෙනාතාරිස් සහ මිනින්ෙදා්රු විස්තර සැකසුම්										
+1 -	 1. Surveyor Details>>	Surveyor Details					මිනින්ෙදා්රු විස්තර										
+2 -	 2.Surveyor Name>>	Surveyor Name					මිනින්ෙදා්රු නම										
+3 -	 3. Enter New Surveyor>>	Enter New Surveyor					නව මිනින්ෙදා්රුවකු ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5.Surveyor Code>>	Surveyor Code					මිනින්ෙදා්රු  කේතය										
+6 -	 6. Surveyor Full Name>>	Surveyor Full Name					මිනින්ෙදා්රු සම්පුර්ණ නම										
+7 -	 7. Surveyor Name With Initials>>	Surveyor Name With Initials					මිනින්ෙදා්රු මුලකුර සමග නම										
+8 -	 8. Surveyor Address>>	Surveyor Address					මිනින්ෙදා්රු  ලිපිනය										
+9 -	 9. Surveyor Tel - Fixed>>	Surveyor Tel - Fixed					මිනින්ෙදා්රු  දුර. අංකය - ස්ථාවර										
+10 -	 10.  Surveyor Tel - Mob>>	Surveyor Tel - Mob					මිනින්ෙදා්රු  දුර. අංකය - ජංගම										
+11 -	 11. Surveyor Email>>	Surveyor Email					මිනින්ෙදා්රු  විද්‍යුත් තැපෑල										
+12 -	 12. Remove>>	Remove					ඉවත් කරන්න										
+------------------------------------------------------------------- 
+Log to Notary And Surveyor Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-22 - 15:57:50
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-22 - 16:06:53 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ නොතාරිස් සහ මිනින්දෝරු විස්තර සැකසුම්					இல் நோட்டரி மற்றும் நில அளவையாளர் விபர அமைப்புகள்					
+1 -	 1. Surveyor Details>>	Surveyor Details					මිනින්දෝරු විස්තර					நில அளவையாளர் விவரங்கள்					
+2 -	 2.Surveyor Name>>	Surveyor Name					මිනින්දෝරු නම					நில அளவையாளரின் பெயர்					
+3 -	 3. Enter New Surveyor>>	Enter New Surveyor					නව මිනින්දෝරුවකු එකතු කරන්න					புதிய நில அளவையாளரைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5.Surveyor Code>>	Surveyor Code					මිනින්දෝරු කේතය					நில அளவையாளர் குறியீடு					
+6 -	 6. Surveyor Full Name>>	Surveyor Full Name					මිනින්දෝරු සම්පුර්ණ නම					நில அளவையாளரின் முழுப் பெயர்					
+7 -	 7. Surveyor Name With Initials>>	Surveyor Name With Initials					මිනින්දෝරු මුලකුර සමග නම					நில அளவையாளரின் இயற்பெயர் எழுத்துக்களுடன் கூடிய பெயர்					
+8 -	 8. Surveyor Address>>	Surveyor Address					මිනින්දෝරු ලිපිනය					நில அளவையாளரின் முகவரி					
+9 -	 9. Surveyor Tel - Fixed>>	Surveyor Tel - Fixed					මිනින්දෝරු  දුර. අංකය - ස්ථාවර					நில அளவையாளரின் தொலைபேசி எண் - நிலையானது					
+10 -	 10.  Surveyor Tel - Mob>>	Surveyor Tel - Mob					මිනින්ෙදා්රු  දුර. අංකය - ජංගම					நில அளவையாளரின்  தொலைபேசி எண் - கைபேசி					
+11 -	 11. Surveyor Email>>	Surveyor Email					මිනින්දෝරු  විද්‍යුත් තැපෑල					நில அளவையாளரின் மின்னஞ்சல்					
+12 -	 12. Remove>>	Remove					ඉවත් කරන්න					நீக்கவும்					
+------------------------------------------------------------------- 
+Log to Notary And Surveyor Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-23 - 20:33:39
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-23 - 20:35:22 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ නොතාරිස් සහ මිනින්දෝරු විස්තර සැකසුම්					இல் நோட்டரி மற்றும் நில அளவையாளர் விபர அமைப்புகள்					
+1 -	 1. Surveyor Details>>	Surveyor Details					මිනින්දෝරු විස්තර					நில அளவையாளர் விவரங்கள்					
+2 -	 2.Surveyor Name>>	Surveyor Name					මිනින්දෝරු නම					நில அளவையாளரின் பெயர்					
+3 -	 3. Enter New Surveyor>>	Enter New Surveyor					නව මිනින්දෝරුවකු එකතු කරන්න					புதிய நில அளவையாளரைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5.Surveyor Code>>	Surveyor Code					මිනින්දෝරු කේතය					நில அளவையாளர் குறியீடு					
+6 -	 6. Surveyor Full Name>>	Surveyor Full Name					මිනින්දෝරු සම්පුර්ණ නම					நில அளவையாளரின் முழுப் பெயர்					
+7 -	 7. Surveyor Name With Initials>>	Surveyor Name With Initials					මිනින්දෝරු මුලකුර සමග නම					நில அளவையாளரின் இயற்பெயர் எழுத்துக்களுடன் கூடிய பெயர்					
+8 -	 8. Surveyor Address>>	Surveyor Address					මිනින්දෝරු ලිපිනය					நில அளவையாளரின் முகவரி					
+9 -	 9. Surveyor Tel - Fixed>>	Surveyor Tel - Fixed					මිනින්දෝරු  දුර. අංකය - ස්ථාවර					நில அளவையாளரின் தொலைபேசி எண் - நிலையானது					
+10 -	 10.  Surveyor Tel - Mob>>	Surveyor Tel - Mob					මිනින්ෙදා්රු  දුර. අංකය - ජංගම					நில அளவையாளரின்  தொலைபேசி எண் - கைபேசி					
+11 -	 11. Surveyor Email>>	Surveyor Email					මිනින්දෝරු  විද්‍යුත් තැපෑල					நில அளவையாளரின் மின்னஞ்சல்					
+12 -	 12. Remove>>	Remove					ඉවත් කරන්න					நீக்கவும்					
+13 -	 13. Active, Inactive or Remove>>	Active, Inactive or Remove					සක්‍රීය, අක්‍රීය ෙහා් ඉවත් කිරීම										
+14 -	 14. Active>>	Active					Active										
+15 -	 15. InActive>>	InActive					InActive										
+16 -	 16. Remove>>	Remove					Remove										
+------------------------------------------------------------------- 
+Log to Notary And Surveyor Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-24 - 03:37:09
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-24 - 03:39:36 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ නොතාරිස් සහ මිනින්දෝරු විස්තර සැකසුම්					இல் நோட்டரி மற்றும் நில அளவையாளர் விபர அமைப்புகள்					
+1 -	 1. Surveyor Details>>	Surveyor Details					මිනින්දෝරු විස්තර					நில அளவையாளர் விவரங்கள்					
+2 -	 2.Surveyor Name>>	Surveyor Name					මිනින්දෝරු නම					நில அளவையாளரின் பெயர்					
+3 -	 3. Enter New Surveyor>>	Enter New Surveyor					නව මිනින්දෝරුවකු එකතු කරන්න					புதிய நில அளவையாளரைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5.Surveyor Code>>	Surveyor Code					මිනින්දෝරු කේතය					நில அளவையாளர் குறியீடு					
+6 -	 6. Surveyor Full Name>>	Surveyor Full Name					මිනින්දෝරු සම්පුර්ණ නම					நில அளவையாளரின் முழுப் பெயர்					
+7 -	 7. Surveyor Name With Initials>>	Surveyor Name With Initials					මිනින්දෝරු මුලකුර සමග නම					நில அளவையாளரின் இயற்பெயர் எழுத்துக்களுடன் கூடிய பெயர்					
+8 -	 8. Surveyor Address>>	Surveyor Address					මිනින්දෝරු ලිපිනය					நில அளவையாளரின் முகவரி					
+9 -	 9. Surveyor Tel - Fixed>>	Surveyor Tel - Fixed					මිනින්දෝරු  දුර. අංකය - ස්ථාවර					நில அளவையாளரின் தொலைபேசி எண் - நிலையானது					
+10 -	 10.  Surveyor Tel - Mob>>	Surveyor Tel - Mob					මිනින්ෙදා්රු  දුර. අංකය - ජංගම					நில அளவையாளரின்  தொலைபேசி எண் - கைபேசி					
+11 -	 11. Surveyor Email>>	Surveyor Email					මිනින්දෝරු  විද්‍යුත් තැපෑල					நில அளவையாளரின் மின்னஞ்சல்					
+12 -	 12. Remove>>	Remove					ඉවත් කරන්න					நீக்கவும்					
+13 -	 13. Active, Inactive or Remove>>	Active, Inactive or Remove					සක්‍රීය, අක්‍රීය ෙහා් ඉවත් කිරීම										
+14 -	 14. Notary Details>>	Notary Details					ෙනාතාරිස් විස්තර										
+15 -	 15. Notary Name>>	Notary Name					ෙනාතාරිස්ෙග් නම										
+16 -	 16. Add New Notary>>	Add New Notary					නව ෙනාතාරිස්වරයකු එක්කරන්න										
+------------------------------------------------------------------- 
+
+
+ Notary And Surveyor Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-24 - 04:13:02 
+ : 
+0 -	 0. This Page HL>>	Notary And Surveyor Details Page in Web Site					වෙබ් අඩවියේ නොතාරිස් සහ මිනින්දෝරු විස්තර සැකසුම්					இல் நோட்டரி மற்றும் நில அளவையாளர் விபர அமைப்புகள்					
+1 -	 1. Surveyor Details>>	Surveyor Details					මිනින්දෝරු විස්තර					நில அளவையாளர் விவரங்கள்					
+2 -	 2.Surveyor Name>>	Surveyor Name					මිනින්දෝරු නම					நில அளவையாளரின் பெயர்					
+3 -	 3. Enter New Surveyor>>	Enter New Surveyor					නව මිනින්දෝරුවකු එකතු කරන්න					புதிய நில அளவையாளரைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5.Surveyor Code>>	Surveyor Code					මිනින්දෝරු කේතය					நில அளவையாளர் குறியீடு					
+6 -	 6. Surveyor Full Name>>	Surveyor Full Name					මිනින්දෝරු සම්පුර්ණ නම					நில அளவையாளரின் முழுப் பெயர்					
+7 -	 7. Surveyor Name With Initials>>	Surveyor Name With Initials					මිනින්දෝරු මුලකුර සමග නම					நில அளவையாளரின் இயற்பெயர் எழுத்துக்களுடன் கூடிய பெயர்					
+8 -	 8. Surveyor Address>>	Surveyor Address					මිනින්දෝරු ලිපිනය					நில அளவையாளரின் முகவரி					
+9 -	 9. Surveyor Tel - Fixed>>	Surveyor Tel - Fixed					මිනින්දෝරු  දුර. අංකය - ස්ථාවර					நில அளவையாளரின் தொலைபேசி எண் - நிலையானது					
+10 -	 10.  Surveyor Tel - Mob>>	Surveyor Tel - Mob					මිනින්ෙදා්රු  දුර. අංකය - ජංගම					நில அளவையாளரின்  தொலைபேசி எண் - கைபேசி					
+11 -	 11. Surveyor Email>>	Surveyor Email					මිනින්දෝරු  විද්‍යුත් තැපෑල					நில அளவையாளரின் மின்னஞ்சல்					
+12 -	 12. Remove>>	Remove					ඉවත් කරන්න					நீக்கவும்					
+13 -	 13. Active, Inactive or Remove>>	Active, Inactive or Remove					සක්‍රීය, අක්‍රීය ෙහා් ඉවත් කිරීම					செயலில், செயலற்ற, அகற்று					
+14 -	 14. Notary Details>>	Notary Details					නොතාරිස්ගේ විස්තර					நோத்தாரிஸ் விபரங்கள்					
+15 -	 15. Notary Name>>	Notary Name					නොතාරිස්ගේ නම					நோத்தாரிஸின் பெயர்					
+16 -	 16. Add New Notary>>	Add New Notary					නව නොතාරිස්වරයෙකු එක්කරන්න					புதிய நோத்தாரிஸை சேர்க்கவும்					
+17 -	 17. Notary&#039;s Code>>	Notary&#039;s Code					නොතාරිස්ගේ  කේතය					நோத்தாரிஸின் குறியீடு					
+18 -	 18. Full Name of the Notary>>	Notary&#039;s  Full Name					නොතාරිස්ගේ සම්පුර්ණ නම					நோத்தாரிஸின் முழுப் பெயர்					
+19 -	 19. Notary&#039;s Name with Initials>>	Notary&#039;s Name with Initials					නොතාරිස්ගේ මුලකුරු සමග නම					நோத்தாரிஸின் தலைப்பெழுத்துக்களுடனான பெயர்					
+20 -	 20 Notary&#039;s Address>>	Notary&#039;s Address					නොතාරිස්ගේ  ලිපිනය					நோத்தாரிஸின் முகவரி					
+21 -	 21. Notary&#039;s Phone No. - Landline>>	Notary&#039;s Phone No. - Landline					නොතාරිස්ගේ දුර. අංකය - ස්ථාවර					நோத்தாரிஸின் தொலைபேசி எண் - நிலையானது					
+22 -	 22. Notary&#039;s Phone No. - Mobile>>	Notary&#039;s Phone No. - Mobile					නොතාරිස්ගේ දුර. අංකය - ජංගම					நோத்தாரிஸின் தொலைபேசி எண் - கைபேசி					
+23 -	 23. Notary&#039;s Email>>	Notary&#039;s Email					නොතාරිස්ගේ විද්‍යුත් තැපෑල					நோத்தாரிஸின் மின்னஞ்சல்					
+------------------------------------------------------------------- 
+Log to Notary And Surveyor Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-24 - 18:38:42

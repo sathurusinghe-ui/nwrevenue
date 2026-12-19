@@ -1,0 +1,52 @@
+
+Log to Bank And Branch Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:35:51
+
+
+ Bank And Branch Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 03:36:08 
+ : 
+0 -	 0. This Page HL>>	Bank And Branch Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+------------------------------------------------------------------- 
+Log to Bank And Branch Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-20 - 19:28:50
+
+
+ Bank And Branch Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-20 - 19:32:34 
+ : 
+0 -	 0. This Page HL>>	Bank And Branch Details Page in Web Site					වෙබ් අඩවියේ බැංකු විස්තර සැකසුම්										
+1 -	 1.  Bank Details>>	Bank Details					බැංකු විස්තර										
+2 -	 2. Name of Bank>>	Name of Bank					බැංකුෙව් නම										
+3 -	 3. Enter New Bank>>	Enter New Bank					නව බැංකුවක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Bank Code>>	Bank Code					බැංකු කේතය										
+6 -	 6.>>																
+7 -	 7.>>																
+8 -	 8.>>																
+9 -	 9.>>																
+------------------------------------------------------------------- 
+Log to Bank And Branch Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-21 - 03:21:49
+
+
+ Bank And Branch Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-21 - 03:57:08 
+ : 
+0 -	 0. This Page HL>>	Bank And Branch Details Page in Web Site					වෙබ් අඩවියේ බැංකු විස්තර සැකසුම්										
+1 -	 1.  Bank Details>>	Bank Details					බැංකු විස්තර										
+2 -	 2. Name of Bank>>	Name of Bank					බැංකුෙව් නම										
+3 -	 3. Enter New Bank>>	Enter New Bank					නව බැංකුවක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Bank Code>>	Bank Code					බැංකු කේතය										
+6 -	 6. Bank Branch Details>>	Bank Branch Details					බැංකු ශාඛා විස්තර										
+7 -	 7. Bank Branch Name>>	Bank Branch Name					බැංකු ශාඛාෙව් නම										
+8 -	 8. Enter New Bank Branch>>	Enter New Bank Branch					නව බැංකු ශාඛාවක් එක් කරන්න										
+9 -	 9. Bank Branch Code>>	Bank Branch Code					බැංකු ශාඛාෙව් ෙක්තය										
+------------------------------------------------------------------- 

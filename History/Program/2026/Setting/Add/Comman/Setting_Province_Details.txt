@@ -1,0 +1,1088 @@
+
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 05:35:27
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 05:36:39 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Deed Date>>	Deed Date					ඔප්පුවේ දිනය										
+3 -	 3. OR>>	OR					හෝ										
+4 -	 4. Land Reg Date>>	Land Reg Date					ඉඩම් රෙජිස්ට්‍රාර් කාර්යාලයට ඉදිරිපත් කළ දිනය										
+5 -	 5. From>>	From					සිට										
+6 -	 6.To>>	To					දක්වා										
+7 -	 7. Land Reg Office>>	Land Reg Office					ඉඩම් රෙජිස්ට්‍රාර් කාර්යාලය										
+8 -	 8. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+9 -	 9. Deed Value>>	Deed Value					ඔප්පුවේ වටිනාකම										
+10 -	 10. Rs.>>	Rs.					Rs.										
+11 -	 11. 1No Of Deeds Per Sheet>>	No Of Deeds Per Sheet					පිටුවක ඔප්පු ගණන										
+12 -	 12. 1000>>	1000					1000										
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15. Reg. A>>	Reg. A					ලියාපදිංචි කිරීම අ										
+16 -	 16. 87>>	87					87										
+17 -	 17. Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds>>	Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds					ඔප්පු පිළිබඳ අංක V දරන නීති ප්‍රඥප්ති වෙළුමේ (107 වෙනි ජේදයේ 31 (26) (අ) වගනිත්ය යටතේ සපයන ලද වාර්තා සටහන්වල උධෘතය										
+18 -	 18.>>																
+19 -	 19. No>>	No					අංක										
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 05:37:10 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Deed Date>>	Deed Date					ඔප්පුවේ දිනය										
+3 -	 3. OR>>	OR					හෝ										
+4 -	 4. Land Reg Date>>	Land Reg Date					ඉඩම් රෙජිස්ට්‍රාර් කාර්යාලයට ඉදිරිපත් කළ දිනය										
+5 -	 5. From>>	From					සිට										
+6 -	 6.To>>	To					දක්වා										
+7 -	 7. Land Reg Office>>	Land Reg Office					ඉඩම් රෙජිස්ට්‍රාර් කාර්යාලය										
+8 -	 8. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+9 -	 9. Deed Value>>	Deed Value					ඔප්පුවේ වටිනාකම										
+10 -	 10. Rs.>>	Rs.					Rs.										
+11 -	 11. 1No Of Deeds Per Sheet>>	No Of Deeds Per Sheet					පිටුවක ඔප්පු ගණන										
+12 -	 12. 1000>>	1000					1000										
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15. Reg. A>>	Reg. A					ලියාපදිංචි කිරීම අ										
+16 -	 16. 87>>	87					87										
+17 -	 17. Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds>>	Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds					ඔප්පු පිළිබඳ අංක V දරන නීති ප්‍රඥප්ති වෙළුමේ (107 වෙනි ජේදයේ 31 (26) (අ) වගනිත්ය යටතේ සපයන ලද වාර්තා සටහන්වල උධෘතය										
+18 -	 18.>>																
+19 -	 19. No>>	No					අංක										
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 05:48:27 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3.>>																
+4 -	 4.>>																
+5 -	 5.>>																
+6 -	 6.>>																
+7 -	 7. Land Reg Office>>	Land Reg Office					ඉඩම් රෙජිස්ට්‍රාර් කාර්යාලය										
+8 -	 8. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+9 -	 9. Deed Value>>	Deed Value					ඔප්පුවේ වටිනාකම										
+10 -	 10. Rs.>>	Rs.					Rs.										
+11 -	 11. 1No Of Deeds Per Sheet>>	No Of Deeds Per Sheet					පිටුවක ඔප්පු ගණන										
+12 -	 12. 1000>>	1000					1000										
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15. Reg. A>>	Reg. A					ලියාපදිංචි කිරීම අ										
+16 -	 16. 87>>	87					87										
+17 -	 17. Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds>>	Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds					ඔප්පු පිළිබඳ අංක V දරන නීති ප්‍රඥප්ති වෙළුමේ (107 වෙනි ජේදයේ 31 (26) (අ) වගනිත්ය යටතේ සපයන ලද වාර්තා සටහන්වල උධෘතය										
+18 -	 18.>>																
+19 -	 19. No>>	No					අංක										
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 06:07:05 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5.>>																
+6 -	 6.>>																
+7 -	 7.>>																
+8 -	 8.>>																
+9 -	 9. Deed Value>>	Deed Value					ඔප්පුවේ වටිනාකම										
+10 -	 10. Rs.>>	Rs.					Rs.										
+11 -	 11. 1No Of Deeds Per Sheet>>	No Of Deeds Per Sheet					පිටුවක ඔප්පු ගණන										
+12 -	 12. 1000>>	1000					1000										
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15. Reg. A>>	Reg. A					ලියාපදිංචි කිරීම අ										
+16 -	 16. 87>>	87					87										
+17 -	 17. Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds>>	Extract of Entries from Returns furnished under Section 31 (26) (a) Cap. 107 - Leg. Enactments Vol. V in respect of Deeds					ඔප්පු පිළිබඳ අංක V දරන නීති ප්‍රඥප්ති වෙළුමේ (107 වෙනි ජේදයේ 31 (26) (අ) වගනිත්ය යටතේ සපයන ලද වාර්තා සටහන්වල උධෘතය										
+18 -	 18.>>																
+19 -	 19. No>>	No					අංක										
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 18:05:02
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 18:06:19 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7.>>																
+8 -	 8.>>																
+9 -	 9.>>																
+10 -	 10.>>																
+11 -	 11.>>																
+12 -	 12.>>																
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15.>>																
+16 -	 16.>>																
+17 -	 17.>>																
+18 -	 18.>>																
+19 -	 19.>>																
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 18:10:30 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8.>>																
+9 -	 9.>>																
+10 -	 10.>>																
+11 -	 11.>>																
+12 -	 12.>>																
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15.>>																
+16 -	 16.>>																
+17 -	 17.>>																
+18 -	 18.>>																
+19 -	 19.>>																
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-06 - 18:23:52 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10.>>																
+11 -	 11.>>																
+12 -	 12.>>																
+13 -	 13.>>																
+14 -	 14.>>																
+15 -	 15.>>																
+16 -	 16.>>																
+17 -	 17.>>																
+18 -	 18.>>																
+19 -	 19.>>																
+20 -	 20. Name of Notary>>	Name of Notary					නොතාරිස්ගේ නම										
+21 -	 21. No of Deed>>	No of Deed					ඔප්පුවේ අංකය										
+22 -	 22. Date of Deed>>	Date of Deed					ඔප්පුවේ දිනය										
+23 -	 23. Nature of Instrument>>	Nature of Instrument					ලියවිල්ලේ ස්වභාවය										
+24 -	 24. Name of Parties and Address>>	Name of Parties and Address					පාර්ශවකරුවන්ගේ නම් සහ ලිපිනයන්										
+25 -	 25. Grantor>>	Grantor					දීමනාකරු										
+26 -	 26. Grantee>>	Grantee					ලැබුම්කරු										
+27 -	 27. District of Registration>>	District of Registration					ලියාපදිංචි කිරීමේ දිස්ත්‍රික්කය										
+28 -	 28. Village in Wich Land Situated>>	Village in Wich Land Situated					ඉඩම පිහිටි ගම										
+29 -	 29. Name Of Land>>	Name Of Land					ඉඩමේ නම										
+30 -	 30. Extent of Land>>	Extent of Land					ඉඩමේ ප්‍රමාණය										
+31 -	 31. Consideration>>	Consideration					මුදල										
+32 -	 32. ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය>>	ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය					ඉඩම් සහ දිස්ත්‍රික්ක රෙජිස්ට්‍රාර් කාර්යාලය										
+33 -	 33. ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්>>	ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්					ඉඩම් සහ අතිරේක දිස්ත්‍රික් රෙජිස්ට්‍රාර්										
+34 -	 34. Dඅනික් පිට හා සම්බන්ධයි/ Continued Over>>	අනික් පිට හා සම්බන්ධයි/ Continued Over					අනික් පිට හා සම්බන්ධයි/ Continued Over										
+35 -	 35. වාර්තාව සකස් වන්නේ>>	වාර්තාව සකස් වන්නේ					වාර්තාව සකස් වන්නේ										
+36 -	 36. පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					පළමු පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+37 -	 37. දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්>>	දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්					දෙවන පිටපත් භාර ගැනීමේ තොරතුරු මඟින්										
+38 -	 38. පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි>>	පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි					පළමු පිටපත් භාර ගැනීමේ තොරතුරු උපයෝගි කරගෙන සකස් කරන ලද ලේඛනයකි										
+39 -	 39. All>>	All					සියලුම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 04:13:22 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-07 - 04:15:42 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-09 - 03:19:05
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-09 - 03:22:24 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-10 - 04:09:50
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-10 - 04:12:59 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+15 -	 >>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+16 -	 >>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+17 -	 >>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+18 -	 >>	DS Code					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල  ෙක්තය										
+19 -	 >>	DS Code - Old					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල පැරණි  කේතය										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-10 - 04:13:43 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS Code					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල  ෙක්තය										
+18 -	 18. DS Code - Old>>	DS Code - Old					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල පැරණි  කේතය										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-11 - 20:27:44
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-11 - 20:38:22 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-14 - 03:56:55
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-14 - 03:57:58 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-14 - 04:07:02 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-16 - 03:49:39
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-16 - 04:17:57 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-16 - 04:29:18 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය										
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-17 - 04:21:57
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:02:28
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:02:42 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 05:07:30 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:22:51
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:24:26 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-25 - 19:34:08 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com si by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 04:58:44
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:01:00 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+35 -	 35.>>						කාර්යාල ලිපිනය										
+36 -	 36.>>						කාර්යාල දුරකතන අංකය										
+37 -	 37.>>						කාර්යාල ෆැක්ස් අංකය										
+38 -	 38.>>						කාර්යාල ෙකටි පණිවිඩ අංකය										
+39 -	 39.>>						කාර්යාල ෙවිද්‍යුත් තැපෑල										
+40 -	 40.>>						කාර්යාල ෙවබ් අඩවිය										
+41 -	 41.>>						ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් නම										
+42 -	 42.>>						ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් තනතුඑ										
+43 -	 43.>>						ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් දුරකතන අංකය										
+44 -	 44.>>						ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:05:59 
+ : 
+0 -	 0. This Page HL>>	Province Details Page in Web Site					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්										
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර										
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම										
+3 -	 3. Enter New Province>>	Enter New Province					නව පළාතක් ඒක් කරන්න										
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න										
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+35 -	 35. Office Address>>	Office Address					කාර්යාල ලිපිනය										
+36 -	 36. Office Tel No>>	Office Tel No					කාර්යාල දුරකතන අංකය										
+37 -	 37. Office Fax No>>	Office Fax No					කාර්යාල ෆැක්ස් අංකය										
+38 -	 38. Office Email Address>>	Office SMS No					කාර්යාල ෙකටි පණිවිඩ අංකය										
+39 -	 39.>>	Office Email Address					කාර්යාල ෙවිද්‍යුත් තැපෑල										
+40 -	 40. Office Web>>	Office Web					කාර්යාල ෙවබ් අඩවිය										
+41 -	 41. Dept Head Name>>	Dept Head Name					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් නම										
+42 -	 42. Dept Head Post>>	Dept Head Post					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් තනතුඑ										
+43 -	 43. Dept Head Tel No>>	Dept Head Tel No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් දුරකතන අංකය										
+44 -	 44. Dept Head Fax No>>	Dept Head Fax No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+45 -	 45. Dept Head Email Address>>	Dept Head Email Address					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් විද්‍යුත් තැපැල										
+46 -	 46. Off Head Name>>	Off Head Name					කාර්යාල ප්‍රධානියාෙග් නම										
+47 -	 47. Off Head Post>>	Off Head Post					කාර්යාල ප්‍රධානියාෙග් තනතුර										
+48 -	 48. Off Head Tel No>>	Off Head Tel No					කාර්යාල ප්‍රධානියාෙග් දුරකතන අංකය										
+49 -	 49. Off Head Fax No>>	Off Head Fax No					කාර්යාල ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+50 -	 50. Off Head Email Address>>	Off Head Email Address					කාර්යාල ප්‍රධානියාෙග් විද්‍යුත් තැපෑල										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:10:40 
+ : 
+0 -	 0. This Page HL>>	Website Province Details Settings					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්					இணையதள மாகாண விபர அமைப்புகள்					
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර					மாகாண விபரங்கள்					
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම					மாகாணத்தின் பெயர்					
+3 -	 3. Add New Province>>	Add New Province					නව පළාතක් එක්කරන්න					புதிய மாகாணத்தைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5. Province No>>	Province No					පළාත් අංකය										
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය										
+7 -	 7. Province Name>>	Province Name					පළාතේ නම										
+8 -	 8. Province Web>>	Province Web					පළාත් වෙබ් අඩවිය										
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+35 -	 35. Office Address>>	Office Address					කාර්යාල ලිපිනය										
+36 -	 36. Office Tel No>>	Office Tel No					කාර්යාල දුරකතන අංකය										
+37 -	 37. Office Fax No>>	Office Fax No					කාර්යාල ෆැක්ස් අංකය										
+38 -	 38. Office Email Address>>	Office SMS No					කාර්යාල ෙකටි පණිවිඩ අංකය										
+39 -	 39.>>	Office Email Address					කාර්යාල ෙවිද්‍යුත් තැපෑල										
+40 -	 40. Office Web>>	Office Web					කාර්යාල ෙවබ් අඩවිය										
+41 -	 41. Dept Head Name>>	Dept Head Name					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් නම										
+42 -	 42. Dept Head Post>>	Dept Head Post					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් තනතුඑ										
+43 -	 43. Dept Head Tel No>>	Dept Head Tel No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් දුරකතන අංකය										
+44 -	 44. Dept Head Fax No>>	Dept Head Fax No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+45 -	 45. Dept Head Email Address>>	Dept Head Email Address					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් විද්‍යුත් තැපැල										
+46 -	 46. Off Head Name>>	Off Head Name					කාර්යාල ප්‍රධානියාෙග් නම										
+47 -	 47. Off Head Post>>	Off Head Post					කාර්යාල ප්‍රධානියාෙග් තනතුර										
+48 -	 48. Off Head Tel No>>	Off Head Tel No					කාර්යාල ප්‍රධානියාෙග් දුරකතන අංකය										
+49 -	 49. Off Head Fax No>>	Off Head Fax No					කාර්යාල ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+50 -	 50. Off Head Email Address>>	Off Head Email Address					කාර්යාල ප්‍රධානියාෙග් විද්‍යුත් තැපෑල										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-26 - 05:14:42 
+ : 
+0 -	 0. This Page HL>>	Website Province Details Settings					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්					இணையதள மாகாண விபர அமைப்புகள்					
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර					மாகாண விபரங்கள்					
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම					மாகாணத்தின் பெயர்					
+3 -	 3. Add New Province>>	Add New Province					නව පළාතක් එක්කරන්න					புதிய மாகாணத்தைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5. Province No>>	Province No					පළාත් අංකය					மாகாண இலக்கம்					
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය					மாகாணக் குறியீடு					
+7 -	 7. Province Name>>	Province Name					පළාතේ නම					மாகாணத்தின் பெயர்					
+8 -	 8. Provincial Website>>	Provincial Website					පළාත් වෙබ් අඩවිය					மாகாண இணையதளம்					
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+35 -	 35. Office Address>>	Office Address					කාර්යාල ලිපිනය										
+36 -	 36. Office Tel No>>	Office Tel No					කාර්යාල දුරකතන අංකය										
+37 -	 37. Office Fax No>>	Office Fax No					කාර්යාල ෆැක්ස් අංකය										
+38 -	 38. Office Email Address>>	Office SMS No					කාර්යාල ෙකටි පණිවිඩ අංකය										
+39 -	 39.>>	Office Email Address					කාර්යාල ෙවිද්‍යුත් තැපෑල										
+40 -	 40. Office Web>>	Office Web					කාර්යාල ෙවබ් අඩවිය										
+41 -	 41. Dept Head Name>>	Dept Head Name					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් නම										
+42 -	 42. Dept Head Post>>	Dept Head Post					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් තනතුඑ										
+43 -	 43. Dept Head Tel No>>	Dept Head Tel No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් දුරකතන අංකය										
+44 -	 44. Dept Head Fax No>>	Dept Head Fax No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+45 -	 45. Dept Head Email Address>>	Dept Head Email Address					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් විද්‍යුත් තැපැල										
+46 -	 46. Off Head Name>>	Off Head Name					කාර්යාල ප්‍රධානියාෙග් නම										
+47 -	 47. Off Head Post>>	Off Head Post					කාර්යාල ප්‍රධානියාෙග් තනතුර										
+48 -	 48. Off Head Tel No>>	Off Head Tel No					කාර්යාල ප්‍රධානියාෙග් දුරකතන අංකය										
+49 -	 49. Off Head Fax No>>	Off Head Fax No					කාර්යාල ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+50 -	 50. Off Head Email Address>>	Off Head Email Address					කාර්යාල ප්‍රධානියාෙග් විද්‍යුත් තැපෑල										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-28 - 20:13:17
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-28 - 20:15:49 
+ : 
+0 -	 0. This Page HL>>	Website Province Details Settings					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්					இணையதள மாகாண விபர அமைப்புகள்					
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර					மாகாண விபரங்கள்					
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම					மாகாணத்தின் பெயர்					
+3 -	 3. Add New Province>>	Add New Province					නව පළාතක් එක්කරන්න					புதிய மாகாணத்தைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5. Province No>>	Province No					පළාත් අංකය					மாகாண இலக்கம்					
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය					மாகாணக் குறியீடு					
+7 -	 7. Province Name>>	Province Name					පළාතේ නම					மாகாணத்தின் பெயர்					
+8 -	 8. Provincial Website>>	Provincial Website					පළාත් වෙබ් අඩවිය					மாகாண இணையதளம்					
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+35 -	 35. Office Address>>	Office Address					කාර්යාල ලිපිනය										
+36 -	 36. Office Tel No>>	Office Tel No					කාර්යාල දුරකතන අංකය										
+37 -	 37. Office Fax No>>	Office Fax No					කාර්යාල ෆැක්ස් අංකය										
+38 -	 38. Office Email Address>>	Office SMS No					කාර්යාල ෙකටි පණිවිඩ අංකය										
+39 -	 39.>>	Office Email Address					කාර්යාල ෙවිද්‍යුත් තැපෑල										
+40 -	 40. Office Web>>	Office Web					කාර්යාල ෙවබ් අඩවිය										
+41 -	 41. Dept Head Name>>	Dept Head Name					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් නම										
+42 -	 42. Dept Head Post>>	Dept Head Post					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් තනතුඑ										
+43 -	 43. Dept Head Tel No>>	Dept Head Tel No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් දුරකතන අංකය										
+44 -	 44. Dept Head Fax No>>	Dept Head Fax No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+45 -	 45. Dept Head Email Address>>	Dept Head Email Address					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් විද්‍යුත් තැපැල										
+46 -	 46. Off Head Name>>	Off Head Name					කාර්යාල ප්‍රධානියාෙග් නම										
+47 -	 47. Off Head Post>>	Off Head Post					කාර්යාල ප්‍රධානියාෙග් තනතුර										
+48 -	 48. Off Head Tel No>>	Off Head Tel No					කාර්යාල ප්‍රධානියාෙග් දුරකතන අංකය										
+49 -	 49. Off Head Fax No>>	Off Head Fax No					කාර්යාල ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+50 -	 50. Off Head Email Address>>	Off Head Email Address					කාර්යාල ප්‍රධානියාෙග් විද්‍යුත් තැපෑල										
+51 -	 51. Bank Certificate Identify (4)>>	Bank Certificate Identify (4)					බැංකු සහතිකෙය් හදුනාගැනීම් අංකය (4)										
+52 -	 52. Default Pay Slip Identify (4)>>	Default Pay Slip Identify (4)					හිග ගාස්තු ෙගවීම් පෙත් හදුනා ගැනීම් අංකය (4)										
+------------------------------------------------------------------- 
+
+
+ Province Details Setting Insert: sathurusinghesup@gmail.com  
+ by : - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-09-28 - 20:18:36 
+ : 
+0 -	 0. This Page HL>>	Website Province Details Settings					වෙබ් අඩවියේ පලාත් විස්තර සැකසුම්					இணையதள மாகாண விபர அமைப்புகள்					
+1 -	 1. Province Details>>	Province Details					පළාත් විස්තර					மாகாண விபரங்கள்					
+2 -	 2.Name of Province>>	Name of Province					පළාතේ නම					மாகாணத்தின் பெயர்					
+3 -	 3. Add New Province>>	Add New Province					නව පළාතක් එක්කරන්න					புதிய மாகாணத்தைச் சேர்க்கவும்					
+4 -	 4. Pl. Select>>	Pl. Select					කරුණාකර තෝරන්න					தயவுசெய்து தேர்ந்தெடுக்கவும்					
+5 -	 5. Province No>>	Province No					පළාත් අංකය					மாகாண இலக்கம்					
+6 -	 6. Province Code>>	Province Code					පළාත් කේතය					மாகாணக் குறியீடு					
+7 -	 7. Province Name>>	Province Name					පළාතේ නම					மாகாணத்தின் பெயர்					
+8 -	 8. Provincial Website>>	Provincial Website					පළාත් වෙබ් අඩවිය					மாகாண இணையதளம்					
+9 -	 9.>>																
+10 -	 10. District Details>>	District Details					දිස්ත්‍රික්ක විස්තර										
+11 -	 11. District Name>>	District Name					දිස්ත්‍රික්කයේ නම										
+12 -	 12. Enter New District>>	Enter New District					නව දිස්ත්‍රික්කයක් එකතු කරන්න										
+13 -	 13. District No>>	District No					දිස්ත්‍රික්ක අංකය										
+14 -	 14. DS Details>>	DS Details					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල විස්තර										
+15 -	 15. DS Name>>	DS Name					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලෙය් නම										
+16 -	 16. Enter New DS>>	Enter New DS					නව ප්‍රාෙද්ශීය ෙල්කම් කාර්යාලයක් එකතු කරන්න										
+17 -	 17. DS Code>>	DS No					ප්‍රාෙද්ශීය ෙල්කම් කාර්යාල අංකය										
+18 -	 18. Local Authority Details>>	Local Authority Details					පලාත් පාලන අායතනවල විස්තර										
+19 -	 19. Local Authority Name>>	Local Authority Name					පලාත් පාලන අායතනෙය් නම										
+20 -	 20. Enter New Local Authority>>	Enter New Local Authority					නව පලාත් පාලන අායතනයක් එකතු කරන්න										
+21 -	 21. Local Authority No>>	Local Authority No					පලාත් පාලන අායතනෙය් ෙ අංකය										
+22 -	 22. Grama Niladari Division Details>>	Grama Niladari Division Details					ග්‍රාම නිලධාරී කොට්ඨාශ විස්තර										
+23 -	 23. Grama Niladari Division>>	Grama Niladari Division					ග්‍රාම නිලධාරී කොට්ඨාශ										
+24 -	 24. Land Reg>>	Land Reg					ඉඩම්  රෙජි. කාර්යාලය					AS					
+25 -	 25. GS Div New Code>>	GS Div New Code					ග්‍රාම නිලධාරී නව  කේතය										
+26 -	 26. GS Div Old No>>	GS Div Old No					ග්‍රාම නිලධාරී පැරණි අංකය										
+27 -	 27. GS Division Life Code>>	GS Division Life Code					ග්‍රාම නිලධාරී Life කේතය										
+28 -	 28. GS Div Name>>	GS Div Name					ග්‍රාම නිලධාරී කොට්ඨාශයේ නම										
+29 -	 29. Enter New GS Division>>	Enter New GS Division					නව ග්‍රාම නිලධාරී කොට්ඨාශයක් එකතු කරන්න										
+30 -	 30. Department Details>>	Department Details					ෙදපාර්තෙම්න්තු විස්තර										
+31 -	 31. Office>>	Office					කාර්යාලය										
+32 -	 32. Enter New Office>>	Enter New Office					නව කාර්යාලයක් එකතු කරන්න										
+33 -	 33. Office Code>>	Office Code					කාර්යාල කේතය										
+34 -	 34. Office Name>>	Office Name					කාර්යාල නම										
+35 -	 35. Office Address>>	Office Address					කාර්යාල ලිපිනය										
+36 -	 36. Office Tel No>>	Office Tel No					කාර්යාල දුරකතන අංකය										
+37 -	 37. Office Fax No>>	Office Fax No					කාර්යාල ෆැක්ස් අංකය										
+38 -	 38. Office Email Address>>	Office SMS No					කාර්යාල ෙකටි පණිවිඩ අංකය										
+39 -	 39.>>	Office Email Address					කාර්යාල ෙවිද්‍යුත් තැපෑල										
+40 -	 40. Office Web>>	Office Web					කාර්යාල ෙවබ් අඩවිය										
+41 -	 41. Dept Head Name>>	Dept Head Name					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් නම										
+42 -	 42. Dept Head Post>>	Dept Head Post					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් තනතුඑ										
+43 -	 43. Dept Head Tel No>>	Dept Head Tel No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් දුරකතන අංකය										
+44 -	 44. Dept Head Fax No>>	Dept Head Fax No					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+45 -	 45. Dept Head Email Address>>	Dept Head Email Address					ෙදපාර්තෙම්න්තු ප්‍රධානියාෙග් විද්‍යුත් තැපැල										
+46 -	 46. Off Head Name>>	Off Head Name					කාර්යාල ප්‍රධානියාෙග් නම										
+47 -	 47. Off Head Post>>	Off Head Post					කාර්යාල ප්‍රධානියාෙග් තනතුර										
+48 -	 48. Off Head Tel No>>	Off Head Tel No					කාර්යාල ප්‍රධානියාෙග් දුරකතන අංකය										
+49 -	 49. Off Head Fax No>>	Off Head Fax No					කාර්යාල ප්‍රධානියාෙග් ෆැක්ස් අංකය										
+50 -	 50. Off Head Email Address>>	Off Head Email Address					කාර්යාල ප්‍රධානියාෙග් විද්‍යුත් තැපෑල										
+51 -	 51. Bank Certificate Identify (4)>>	Bank Certificate Identify (4)					බැංකු සහතිකෙය් හදුනාගැනීම් අංකය (4)										
+52 -	 52. Default Pay Slip Identify (4)>>	Default Pay Slip Identify (4)					හිග ගාස්තු ෙගවීම් පෙත් හදුනා ගැනීම් අංකය (4)										
+53 -	 53. API Path>>	API Path					API Path										
+------------------------------------------------------------------- 
+Log to Province Details Setting: sathurusinghesup@gmail.com en by :  - IP: 172.18.0.1 - CN -  - Con - - - DT: 2026-10-13 - 03:56:17
