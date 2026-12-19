@@ -1,9 +1,9 @@
 <?php
 /* Docker Compose MySQL Settings */
-define('DB_SERVER', 'db'); // Docker container service name එක (localhost වෙනුවට db)
+define('DB_SERVER', 'revenue-mysql'); // Docker container service name එක (localhost වෙනුවට db)
 define('DB_USERNAME', 'root');
 define('DB_PASSWORD', '1979@7#21$Sa');
-define('DB_NAME', 'nwrevenue_db'); // docker-compose.yml හි ඇති MYSQL_DATABASE නමය
+define('DB_NAME', 'u654537059_stampduty'); // docker-compose.yml හි ඇති MYSQL_DATABASE නමය
  
 /* Attempt to connect to MySQL database */
 try{
