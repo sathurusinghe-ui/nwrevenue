@@ -1,0 +1,71 @@
+Power shell වල පලමු පියවර
+cd D:\nwrevenue
+Set-Alias -Name oc -Value "C:\tools\oc.exe"
+oc version
+
+වැදගත් 
+C:\tools\oc.exe සකසා තිබිය යුතුයි.
+
+02ග පියවර 
+OpenShift Console එකේ ඉහළ දකුණු කෙළවරේ sathurusinghe → Copy login command → Display Token click කර අලුත් oc login ... command එක ගන්න.
+
+
+oc login --token=sha256~ja1GUKFUA_GMnvkZfsgUF70_i2TfAppqh0ufUspvPpc --server=https://api.rm1.0a51.p1.openshiftapps.com:6443
+oc project sathurusinghe-dev
+oc get pods -n sathurusinghe-dev
+
+03. step
+ඊයේ අවසාන Pod Variables නැවත ගැනීම
+Pods අලුත් වෙලා තියෙන්න පුළුවන් නිසා, අවශ්‍ය නම් මේ විදියට fresh pod names ගන්න:
+$MYSQL_POD = oc get pod -l app=revenue-mysql -n sathurusinghe-dev -o jsonpath='{.items[0].metadata.name}'
+$PODS = (oc get pod -l app=revenue -n sathurusinghe-dev -o jsonpath='{.items[*].metadata.name}') -split '\s+' | Where-Object { $_ }
+
+
+
+1. Namespace එකේ ඉතිරි Resources පරීක්ෂා කරන්න
+oc get all,pvc,secret,route -n sathurusinghe-dev
+oc get events -n sathurusinghe-dev --sort-by=.lastTimestamp | Select-Object -Last 20
+
+
+1. Deployments නැවත Scale Up කරන්න
+oc scale deploy/revenue-mysql --replicas=1 -n sathurusinghe-dev
+oc scale deploy/revenue --replicas=3 -n sathurusinghe-dev
+
+oc rollout status deploy/revenue-mysql -n sathurusinghe-dev
+oc rollout status deploy/revenue -n sathurusinghe-dev
+
+
+ඔව්, OpenShift CLI (oc) හරහා nwrevenue-db-secret සහ revenue-mysql deployment environment එකෙන් database විස්තර බලාගත හැක.
+
+1. nwrevenue-db-secret හි අගයන් Decode කර බැලීම
+$sec = oc get secret nwrevenue-db-secret -n sathurusinghe-dev -o json | ConvertFrom-Json
+foreach ($k in @("DB_HOST","DB_PORT","DB_NAME","DB_USER","DB_PASS")) {
+  if ($sec.data.$k) {
+    $val = [Text.Encoding]::UTF8.GetString([Convert]::FromBase64String($sec.data.$k))
+    "{0} = {1}" -f $k, $val
+  }
+}
+
+
+
+
+
+/// Database Create
+1. Tracker Database එක සෑදීම
+revenue-mysql pod එක Running දැයි බලා, Tracker සාදන්න:
+
+oc scale deploy/revenue-mysql --replicas=1 -n sathurusinghe-dev
+oc rollout status deploy/revenue-mysql -n sathurusinghe-dev
+
+$MYSQL_POD = oc get pod -l app=revenue-mysql -n sathurusinghe-dev -o jsonpath='{.items[0].metadata.name}'
+"CREATE DATABASE IF NOT EXISTS ``Tracker`` CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci; SHOW DATABASES;" | oc exec -i -n sathurusinghe-dev $MYSQL_POD -- sh -c 'MYSQL_PWD="$MYSQL_ROOT_PASSWORD" mysql -u root'
+
+
+/// Table ෙයදීම
+2. .sql Dump එක Copy කර Import කිරීම
+ඔබේ dump file එක D:\nwrevenue\DB තුළ තිබේ නම් (නම වෙනස් නම් <TRACKER_DUMP>.sql වෙනුවට එම නම යොදන්න):
+
+Git Hub ට ෙගානු ෙයාමු කිරීම
+cd D:\nwrevenue
+git add DBPath
+git status -s DBPath

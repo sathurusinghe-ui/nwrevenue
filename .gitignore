@@ -23,3 +23,9 @@ node_modules/
 logs/
 tmp/
 cache/
+DB/
+DBPath.zip
+DBPath1/
+"Dockerfile - Copy"
+certs/
+127.0.0.1

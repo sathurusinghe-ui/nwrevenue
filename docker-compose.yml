@@ -1,0 +1,106 @@
+version: '3.8'
+
+services:
+  # 1. Reverse Proxy (HTTPS සඳහා)
+  reverse-proxy:
+    image: nginx:alpine
+    container_name: reverse_proxy
+    ports:
+      - "80:80"     # HTTP
+      - "443:443"   # HTTPS
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - ./certs:/etc/nginx/certs:ro
+    depends_on:
+      - web
+
+  # 2. PHP Web Application එ
+  web:
+    build: .
+    container_name: nwrevenue_web
+    volumes:
+      - .:/var/www/html
+      - ./phpuploads.ini:/usr/local/etc/php/conf.d/phpuploads.ini
+    depends_on:
+      - db
+      - db_landreg
+
+  # 3. 1st Database Service  (nwrevenue_db)
+  db:
+    image: mysql:8.0
+    container_name: mysql_db
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: "1979@7#21$$Sa"
+      MYSQL_DATABASE: nwrevenue_db
+    command: --max_allowed_packet=512M
+    ports:
+      - "3307:3306"
+    volumes:
+      - db_data:/var/lib/mysql
+
+  # 4. 2nd Database Service  (LandReg)
+  db_landreg:
+    image: mysql:8.0
+    container_name: mysql_landreg
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: "1979@7#21$$Sa"
+      MYSQL_DATABASE: LandReg
+    command: --max_allowed_packet=512M
+    ports:
+      - "3308:3306"  # Port conflict - Local PC Port - 3308
+    volumes:
+      - landreg_db_data:/var/lib/mysql
+      
+ # 5. 3rd Database Service  (Notary)
+  db_notary:
+    image: mysql:8.0
+    container_name: mysql_notary
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: "1979@7#21$$Sa"
+      MYSQL_DATABASE: Notary
+    command: --max_allowed_packet=512M
+    ports:
+      - "3309:3306"  # Local PC Port  3309 
+    volumes:
+      - landreg_db_data:/var/lib/mysql
+      
+ # 6. 4th Database Service  (Department)
+  db_department:
+    image: mysql:8.0
+    container_name: mysql_department
+    restart: always
+    environment:
+      MYSQL_ROOT_PASSWORD: "1979@7#21$$Sa"
+      MYSQL_DATABASE: Department
+    command: --max_allowed_packet=512M
+    ports:
+      - "3310:3306"  # Local PC Port  3310
+    volumes:
+      - landreg_db_data:/var/lib/mysql
+      
+      
+  # 5. phpMyAdmin GUI  (Databases )
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin
+    container_name: phpmyadmin_gui
+    ports:
+      - "8001:80"
+    environment:
+      PMA_HOSTS: db,db_landreg,db_notary,db_department  # Databases 2ම phpMyAdmin එකට සම්බන්ධ කළා
+      UPLOAD_LIMIT: 512M
+      MAX_EXECUTION_TIME: 600
+      MYSQL_ROOT_PASSWORD: "1979@7#21$$Sa"
+    depends_on:
+      - db
+      - db_landreg
+      - db_notary
+      - db_department
+
+volumes:
+  db_data:
+  landreg_db_data:
+  notary_db_data:
+  department_db_data:

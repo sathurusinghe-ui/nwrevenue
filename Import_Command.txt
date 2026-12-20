@@ -1,0 +1,30 @@
+// Docker හී Folder සෑදීමට නොහැකි විට
+	docker exec -it nwrevenue_web chmod -R 777 /var/www/html
+
+
+#Extension එක සාර්ථකව Install වූ පසු, Terminal එකේ පහත විධානය ලබා දී පරික්ෂා කළ හැක:
+php -m | grep soap
+
+# Terminal එකේ පහත විධානය ලබා දී Container එක stop කරගන්න:
+docker-compose down
+
+# Terminal එකේ පහත විධානය ලබා දී Container එක build කරගන්න:
+docker-compose up -d
+
+#Dockerfile එක Save කර Terminal එකේ පහත විධානය ලබා දී Container එක Rebuild කරගන්න:
+docker-compose up -d --build
+
+#ඔබගේ docker-compose හි ඇති සියලුම services බලා ගැනීමට පහත command එක run කරන්න:
+docker-compose ps
+
+# පහත command එක මඟින් සියලුම containers restart කළ හැක:
+docker-compose restart
+
+#Docker වල php MySQL max input  vars ගණන බැලීමට:
+docker exec -it nwrevenue_web php -r "echo ini_get('max_input_vars');"
+
+#Docker වල php MySQL max execution time  බැලීමට:
+docker exec -it nwrevenue_web php -r "echo ini_get('max_execution_time');"
+
+
+
