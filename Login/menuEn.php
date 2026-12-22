@@ -48,8 +48,6 @@ if ($offuser != ''){
 }
 
 
-$LineME = []; $LineMS = []; $LineMT = []; $LineMP = []; $LineMH = []; $LinkMA = []; $perval = '';
-
 $allowedColumns = [
     'DeptSup' => 'DeptSup',
     'DeptAdm' => 'DeptAdm',
@@ -63,7 +61,9 @@ $allowedColumns = [
 
 $column = isset($allowedColumns[$offper]) ? $allowedColumns[$offper] : 'DeptSup';
 
-// Database Query
+// Database Query Main Menu
+$LineME = []; $LineMS = []; $LineMT = []; $LineMP = []; $LineMH = []; $LinkMA = []; $perval = '';
+
 $sql = "SELECT * FROM Menu_List_Dept_Prog ORDER BY No"; 
 
 try {
@@ -96,6 +96,324 @@ try {
         }
     } else { 
         error_log("No menu records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+
+// Database Query Add Menu /////////////////////
+$LineAddME = []; $LineAddMS = []; $LineAddMT = []; $LineAddMP = []; $LineAddMH = []; $LinkAddMA = []; $perAddval = '';
+
+$sql = "SELECT * FROM Menu_Add_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perAddval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perAddval == 'Y') {
+                $LineAddME[$id] = $row["WordE"] ?? '';
+                $LineAddMS[$id] = $row["WordS"] ?? '';
+                $LineAddMT[$id] = $row["WordT"] ?? '';
+                $LineAddMH[$id] = $row["WordH"] ?? '';
+                $LinkAddMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineAddMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineAddMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineAddMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineAddME[$id] = ''; $LineAddMS[$id] = ''; $LineAddMT[$id] = '';
+                $LineAddMH[$id] = ''; $LinkAddMA[$id] = ''; $LineAddMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Add records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+
+
+// Database Query Edit Menu /////////////////////
+$LineEditME = []; $LineEditMS = []; $LineEditMT = []; $LineEditMP = []; $LineEditMH = []; $LinkEditMA = []; $perEditval = '';
+
+$sql = "SELECT * FROM Menu_Edit_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perEditval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perEditval == 'Y') {
+                $LineEditME[$id] = $row["WordE"] ?? '';
+                $LineEditMS[$id] = $row["WordS"] ?? '';
+                $LineEditMT[$id] = $row["WordT"] ?? '';
+                $LineEditMH[$id] = $row["WordH"] ?? '';
+                $LinkEditMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineEditMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineEditMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineEditMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineEditME[$id] = ''; $LineEditMS[$id] = ''; $LineEditMT[$id] = '';
+                $LineEditMH[$id] = ''; $LinkEditMA[$id] = ''; $LineEditMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Edit records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+
+// Database Query Checked Menu /////////////////////
+$LineCheME = []; $LineCheMS = []; $LineCheMT = []; $LineCheMP = []; $LineCheMH = []; $LinkCheMA = []; $perCheval = '';
+
+$sql = "SELECT * FROM Menu_Checked_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perCheval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perCheval == 'Y') {
+                $LineCheME[$id] = $row["WordE"] ?? '';
+                $LineCheMS[$id] = $row["WordS"] ?? '';
+                $LineCheMT[$id] = $row["WordT"] ?? '';
+                $LineCheMH[$id] = $row["WordH"] ?? '';
+                $LinkCheMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineCheMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineCheMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineCheMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineCheME[$id] = ''; $LineCheMS[$id] = ''; $LineCheMT[$id] = '';
+                $LineCheMH[$id] = ''; $LinkCheMA[$id] = ''; $LineCheMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Checked records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+// Database Query Print Menu /////////////////////
+$LinePrintME = []; $LinePrintMS = []; $LinePrintMT = []; $LinePrintMP = []; $LinePrintMH = []; $LinkPrintMA = []; $perPrintval = '';
+
+$sql = "SELECT * FROM Menu_Print_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perPrintval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perPrintval == 'Y') {
+                $LinePrintME[$id] = $row["WordE"] ?? '';
+                $LinePrintMS[$id] = $row["WordS"] ?? '';
+                $LinePrintMT[$id] = $row["WordT"] ?? '';
+                $LinePrintMH[$id] = $row["WordH"] ?? '';
+                $LinkPrintMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LinePrintMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LinePrintMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LinePrintMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LinePrintME[$id] = ''; $LinePrintMS[$id] = ''; $LinePrintMT[$id] = '';
+                $LinePrintMH[$id] = ''; $LinkPrintMA[$id] = ''; $LinePrintMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Print records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+// Database Query Report Menu /////////////////////
+$LineRepME = []; $LineRepMS = []; $LineRepMT = []; $LineRepMP = []; $LineRepMH = []; $LinkRepMA = []; $perRepval = '';
+
+$sql = "SELECT * FROM Menu_Report_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perRepval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perRepval == 'Y') {
+                $LineRepME[$id] = $row["WordE"] ?? '';
+                $LineRepMS[$id] = $row["WordS"] ?? '';
+                $LineRepMT[$id] = $row["WordT"] ?? '';
+                $LineRepMH[$id] = $row["WordH"] ?? '';
+                $LinkRepMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineRepMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineRepMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineRepMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineRepME[$id] = ''; $LineRepMS[$id] = ''; $LineRepMT[$id] = '';
+                $LineRepMH[$id] = ''; $LinkRepMA[$id] = ''; $LineRepMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Report records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+// Database Query View Menu /////////////////////
+$LineViewME = []; $LineViewMS = []; $LineViewMT = []; $LineViewMP = []; $LineViewMH = []; $LinkViewMA = []; $perViewval = '';
+
+$sql = "SELECT * FROM Menu_View_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perViewval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perViewval == 'Y') {
+                $LineViewME[$id] = $row["WordE"] ?? '';
+                $LineViewMS[$id] = $row["WordS"] ?? '';
+                $LineViewMT[$id] = $row["WordT"] ?? '';
+                $LineViewMH[$id] = $row["WordH"] ?? '';
+                $LinkViewMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineViewMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineViewMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineViewMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineViewME[$id] = ''; $LineViewMS[$id] = ''; $LineViewMT[$id] = '';
+                $LineViewMH[$id] = ''; $LinkViewMA[$id] = ''; $LineViewMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu View records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+
+// Database Query Tools Menu /////////////////////
+$LineTooME = []; $LineTooMS = []; $LineTooMT = []; $LineTooMP = []; $LineTooMH = []; $LinkTooMA = []; $perTooval = '';
+
+$sql = "SELECT * FROM Menu_Tools_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perTooval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perTooval == 'Y') {
+                $LineTooME[$id] = $row["WordE"] ?? '';
+                $LineTooMS[$id] = $row["WordS"] ?? '';
+                $LineTooMT[$id] = $row["WordT"] ?? '';
+                $LineTooMH[$id] = $row["WordH"] ?? '';
+                $LinkTooMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineTooMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineTooMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineTooMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineTooME[$id] = ''; $LineTooMS[$id] = ''; $LineTooMT[$id] = '';
+                $LineTooMH[$id] = ''; $LinkTooMA[$id] = ''; $LineTooMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Tools records found.");
+    }
+} catch (PDOException $e) {
+    error_log("Database Error: " . $e->getMessage());
+}
+
+// Database Query Setting Menu /////////////////////
+$LineSetME = []; $LineSetMS = []; $LineSetMT = []; $LineSetMP = []; $LineSetMH = []; $LinkSetMA = []; $perSetval = '';
+
+$sql = "SELECT * FROM Menu_Setting_List_Dept_Prog ORDER BY No"; 
+
+try {
+    $stmt = $pdo_notsl->query($sql);
+    $rows = $stmt->fetchAll(PDO::FETCH_ASSOC);
+
+    if (!empty($rows)) {
+        foreach ($rows as $row) {
+            $id = (int)$row['No']; 
+            $perSetval = isset($row[$column]) ? $row[$column] : '';
+            
+            if ($perSetval == 'Y') {
+                $LineSetME[$id] = $row["WordE"] ?? '';
+                $LineSetMS[$id] = $row["WordS"] ?? '';
+                $LineSetMT[$id] = $row["WordT"] ?? '';
+                $LineSetMH[$id] = $row["WordH"] ?? '';
+                $LinkSetMA[$id] = $row["LinkA"] ?? '';
+                
+                if ($lang === 'si') {  
+                    $LineSetMP[$id] = $row["WordS"] ?? ''; 
+                } elseif ($lang === 'ta') {  
+                    $LineSetMP[$id] = $row["WordT"] ?? ''; 
+                } else {  
+                    $LineSetMP[$id] = $row["WordE"] ?? ''; 
+                }
+            } else {
+                $LineSetME[$id] = ''; $LineSetMS[$id] = ''; $LineSetMT[$id] = '';
+                $LineSetMH[$id] = ''; $LinkSetMA[$id] = ''; $LineSetMP[$id] = '';
+            }
+        }
+    } else { 
+        error_log("No menu Setting records found.");
     }
 } catch (PDOException $e) {
     error_log("Database Error: " . $e->getMessage());
@@ -305,41 +623,109 @@ try {
     <a href="<?php echo $provwebhttp; ?>/Login/home.php" class="active">
         <?php echo !empty($LineME[1]) ? $LineME[1] : 'Home'; ?>
     </a>
-
     <!-- Add Menu -->
     <?php if (!empty($LineMP[2])) { ?>
+   
     <div class="custom-dropdown">
         <button class="dropbtn">
             <?php echo $LineMP[2]; ?> <i class="fa fa-caret-down"></i>
         </button>
         <div class="custom-dropdown-content">
             <div class="menu-header">
-                <h4><?php echo $LineMP[99] ?? ''; ?></h4>
+                <h4><?php echo $LineAddMP[0] ?? ''; ?></h4>
             </div> 
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[100])) echo "<h5>{$LineMP[100]}</h5>";
-                        for ($x = 101; $x <= 108; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Self/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineAddMP[1])) echo "<h5>{$LineAddMP[1]}</h5>";
+                        for ($x = 2; $x <= 10; $x++) {
+                            if (!empty($LineAddMP[$x])) {
+                                echo "<a href='/Self/{$LinkAddMA[$x]}.php' target='_blank'>{$LineAddMP[$x]}</a>";
                             }
                         }
                     ?>
-                </div>  
-
-
+                </div>              
+            </div>
+            
+            <div class="custom-dropdown-row">
 				<!-- Add Menu Control Account -->
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[110])) echo "<h5>{$LineMP[110]}</h5>";
-                        for ($x = 111; $x <= 120; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Self/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineAddMP[11])) echo "<h5>{$LineAddMP[11]}</h5>";
+                        for ($x = 12; $x <= 15; $x++) {
+                            if (!empty($LineAddMP[$x])) {
+                                echo "<a href='/Self/{$LinkAddMA[$x]}.php' target='_blank'>{$LineAddMP[$x]}</a>";
                             }
                         }
                     ?>
-                </div>				
+                </div>	
+                           
+            </div>
+                	<!-- Add Menu Collection Branch -->
+                	
+            <div class="custom-dropdown-row">
+                <div class="custom-dropdown-col">
+                    <?php 
+                        if (!empty($LineAddMP[16])) echo "<h5>{$LineAddMP[16]}</h5>";
+                        for ($x = 17; $x <= 20; $x++) {
+                            if (!empty($LineAddMP[$x])) {
+                                echo "<a href='/Self/{$LinkAddMA[$x]}.php' target='_blank'>{$LineAddMP[$x]}</a>";
+                            }
+                        }
+                    ?>
+                </div>        
+            </div>			
+        </div>
+    </div>
+    <?php } ?>
+    
+    <!-- Edit Menu -->
+    <?php if (!empty($LineMP[3])) { ?>
+    <div class="custom-dropdown">
+        <button class="dropbtn">
+            <?php echo $LineMP[3]; ?> <i class="fa fa-caret-down"></i>
+        </button>
+        <div class="custom-dropdown-content">
+            <div class="menu-header">
+                <h4><?php echo $LineEditMP[0] ?? ''; ?></h4>
+            </div>
+            <div class="custom-dropdown-row">
+                <div class="custom-dropdown-col">
+                    <?php 
+                        if (!empty($LineEditMP[1])) echo "<h5>{$LineEditMP[1]}</h5>";
+                        for ($x = 2; $x <= 10; $x++) {
+                            if (!empty($LineEditMP[$x])) {
+                                echo "<a href='/Edit/{$LinkEditMA[$x]}.php' target='_blank'>{$LineEditMP[$x]}</a>";
+                            }
+                        }
+                    ?>
+                </div>              
+            </div>
+        </div>
+    </div>
+    <?php } ?>
+    
+    <!-- Checked Menu -->
+    <?php if (!empty($LineMP[4])) { ?>
+    <div class="custom-dropdown">
+        <button class="dropbtn">
+            <?php echo $LineMP[4]; ?> <i class="fa fa-caret-down"></i>
+        </button>
+        <div class="custom-dropdown-content">
+            <div class="menu-header">
+                <h4><?php echo $LineCheMP[0] ?? ''; ?></h4>
+            </div>
+            <div class="custom-dropdown-row">
+                <div class="custom-dropdown-col">
+                    <?php 
+                        if (!empty($LineCheMP[1])) echo "<h5>{$LineCheMP[1]}</h5>";
+                        for ($x = 2; $x <= 10; $x++) {
+                            if (!empty($LineCheMP[$x])) {
+                                echo "<a href='/Checked/{$LinkCheMA[$x]}.php' target='_blank'>{$LineCheMP[$x]}</a>";
+                            }
+                        }
+                    ?>
+                </div>              
             </div>
         </div>
     </div>
@@ -353,15 +739,15 @@ try {
         </button>
         <div class="custom-dropdown-content">
             <div class="menu-header">
-                <h4><?php echo $LineMP[400] ?? ''; ?></h4>
+                <h4><?php echo $LinePrintMP[0] ?? ''; ?></h4>
             </div>
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[401])) echo "<h5>{$LineMP[401]}</h5>";
-                        for ($x = 402; $x <= 410; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Print/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LinePrintMP[1])) echo "<h5>{$LinePrintMP[1]}</h5>";
+                        for ($x = 2; $x <= 10; $x++) {
+                            if (!empty($LinePrintMP[$x])) {
+                                echo "<a href='/Print/{$LinkPrintMA[$x]}.php' target='_blank'>{$LinePrintMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -379,16 +765,16 @@ try {
         </button>
         <div class="custom-dropdown-content">
             <div class="menu-header">
-                <h4><?php echo $LineMP[500] ?? ''; ?></h4>
+                <h4><?php echo $LineRepMP[0] ?? ''; ?></h4>
             </div>
 			<!-- Report Menu Notary-->
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[501])) echo "<h5>{$LineMP[501]}</h5>";
-                        for ($x = 502; $x <= 505; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Report/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineRepMP[1])) echo "<h5>{$LineRepMP[1]}</h5>";
+                        for ($x = 2; $x <= 5; $x++) {
+                            if (!empty($LineRepMP[$x])) {
+                                echo "<a href='/Report/{$LinkRepMA[$x]}.php' target='_blank'>{$LineRepMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -399,10 +785,10 @@ try {
 			<div class="custom-dropdown-row">
 				<div class="custom-dropdown-col">
 					<?php 
-						if (!empty($LineMP[506])) echo "<h5>{$LineMP[506]}</h5>";
-						for ($x = 507; $x <= 511; $x++) {
-							if (!empty($LineMP[$x])) {
-								echo "<a href='/Report/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+						if (!empty($LineRepMP[6])) echo "<h5>{$LineRepMP[6]}</h5>";
+						for ($x = 7; $x <= 11; $x++) {
+							if (!empty($LineRepMP[$x])) {
+								echo "<a href='/Report/{$LinkRepMA[$x]}.php' target='_blank'>{$LineRepMP[$x]}</a>";
 							}
 						}
 					?>
@@ -413,10 +799,24 @@ try {
 			<div class="custom-dropdown-row">
 				<div class="custom-dropdown-col">
 					<?php 
-						if (!empty($LineMP[512])) echo "<h5>{$LineMP[512]}</h5>";
-						for ($x = 513; $x <= 515; $x++) {
-							if (!empty($LineMP[$x])) {
-								echo "<a href='/Report/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+						if (!empty($LineRepMP[12])) echo "<h5>{$LineRepMP[12]}</h5>";
+						for ($x = 13; $x <= 17; $x++) {
+							if (!empty($LineRepMP[$x])) {
+								echo "<a href='/Report/{$LinkRepMA[$x]}.php' target='_blank'>{$LineRepMP[$x]}</a>";
+							}
+						}
+					?>
+				</div>              
+			</div>
+			
+			<!-- Report Menu Dept-->
+			<div class="custom-dropdown-row">
+				<div class="custom-dropdown-col">
+					<?php 
+						if (!empty($LineRepMP[21])) echo "<h5>{$LineRepMP[21]}</h5>";
+						for ($x = 22; $x <= 22; $x++) {
+							if (!empty($LineRepMP[$x])) {
+								echo "<a href='/Report/{$LinkRepMA[$x]}.php' target='_blank'>{$LineRepMP[$x]}</a>";
 							}
 						}
 					?>
@@ -435,15 +835,15 @@ try {
         </button>
         <div class="custom-dropdown-content">
             <div class="menu-header">
-                <h4><?php echo $LineMP[675] ?? ''; ?></h4>
+                <h4><?php echo $LineViewMP[0] ?? ''; ?></h4>
             </div>
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[676])) echo "<h5>{$LineMP[676]}</h5>";
-                        for ($x = 677; $x <= 685; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Search/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineViewMP[1])) echo "<h5>{$LineViewMP[1]}</h5>";
+                        for ($x = 2; $x <= 20; $x++) {
+                            if (!empty($LineViewMP[$x])) {
+                                echo "<a href='/Search/{$LinkViewMA[$x]}.php' target='_blank'>{$LineViewMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -461,17 +861,17 @@ try {
         </button>
         <div class="custom-dropdown-content">
             <div class="menu-header">
-                <h4><?php echo $LineMP[700] ?? ''; ?></h4>
+                <h4><?php echo $LineTooMP[0] ?? ''; ?></h4>
             </div>
 			
 			<!-- Tools - User --->			
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[701])) echo "<h5>{$LineMP[701]}</h5>";
-                        for ($x = 702; $x <= 709; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Tools/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineTooMP[1])) echo "<h5>{$LineTooMP[1]}</h5>";
+                        for ($x = 2; $x <= 9; $x++) {
+                            if (!empty($LineTooMP[$x])) {
+                                echo "<a href='/Tools/{$LinkTooMA[$x]}.php' target='_blank'>{$LineTooMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -482,10 +882,10 @@ try {
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[710])) echo "<h5>{$LineMP[710]}</h5>";
-                        for ($x = 711; $x <= 725; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Tools/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineTooMP[10])) echo "<h5>{$LineTooMP[10]}</h5>";
+                        for ($x = 11; $x <= 25; $x++) {
+                            if (!empty($LineTooMP[$x])) {
+                                echo "<a href='/Tools/{$LinkTooMA[$x]}.php' target='_blank'>{$LineTooMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -503,27 +903,39 @@ try {
         </button>
         <div class="custom-dropdown-content">
             <div class="menu-header">
-                <h4><?php echo $LineMP[800] ?? ''; ?></h4>
+                <h4><?php echo $LineSetMP[0] ?? ''; ?></h4>
             </div>
             <div class="custom-dropdown-row">
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[801])) echo "<h5>{$LineMP[801]}</h5>";
-                        for ($x = 802; $x <= 810; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Setting/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineSetMP[1])) echo "<h5>{$LineSetMP[1]}</h5>";
+                        for ($x = 2; $x <= 15; $x++) {
+                            if (!empty($LineSetMP[$x])) {
+                                echo "<a href='/Setting/{$LinkSetMA[$x]}.php' target='_blank'>{$LineSetMP[$x]}</a>";
                             }
                         }
                     ?>
                 </div>	
-				
+                
+				<!-- Settings Comman -->
+                <div class="custom-dropdown-col">
+                    <?php 
+                        if (!empty($LineSetMP[16])) echo "<h5>{$LineSetMP[16]}</h5>";
+                        for ($x = 17; $x <= 30; $x++) {
+                            if (!empty($LineSetMP[$x])) {
+                                echo "<a href='/Setting/{$LinkSetMA[$x]}.php' target='_blank'>{$LineSetMP[$x]}</a>";
+                            }
+                        }
+                    ?>
+                </div>
+                
 				<!-- Settings Notary -->
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[811])) echo "<h5>{$LineMP[811]}</h5>";
-                        for ($x = 812; $x <= 816; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Setting/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineSetMP[31])) echo "<h5>{$LineSetMP[31]}</h5>";
+                        for ($x = 32; $x <= 36; $x++) {
+                            if (!empty($LineSetMP[$x])) {
+                                echo "<a href='/Setting/{$LinkSetMA[$x]}.php' target='_blank'>{$LineSetMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -532,10 +944,10 @@ try {
 				<!-- Settings Land Reg -->
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[817])) echo "<h5>{$LineMP[817]}</h5>";
-                        for ($x = 818; $x <= 821; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Setting/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineSetMP[37])) echo "<h5>{$LineSetMP[37]}</h5>";
+                        for ($x = 38; $x <= 41; $x++) {
+                            if (!empty($LineSetMP[$x])) {
+                                echo "<a href='/Setting/{$LinkSetMA[$x]}.php' target='_blank'>{$LineSetMP[$x]}</a>";
                             }
                         }
                     ?>
@@ -544,26 +956,27 @@ try {
 				<!-- Settings LGA -->
                 <div class="custom-dropdown-col">
                     <?php 
-                        if (!empty($LineMP[822])) echo "<h5>{$LineMP[822]}</h5>";
-                        for ($x = 823; $x <= 829; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Setting/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
+                        if (!empty($LineSetMP[42])) echo "<h5>{$LineSetMP[42]}</h5>";
+                        for ($x = 43; $x <= 49; $x++) {
+                            if (!empty($LineSetMP[$x])) {
+                                echo "<a href='/Setting/{$LinkSetMA[$x]}.php' target='_blank'>{$LineSetMP[$x]}</a>";
+                            }
+                        }
+                    ?>
+                </div>
+                
+				<!-- Settings Dept -->
+                <div class="custom-dropdown-col">
+                    <?php 
+                        if (!empty($LineSetMP[50])) echo "<h5>{$LineSetMP[50]}</h5>";
+                        for ($x = 51; $x <= 55; $x++) {
+                            if (!empty($LineSetMP[$x])) {
+                                echo "<a href='/Setting/{$LinkSetMA[$x]}.php' target='_blank'>{$LineSetMP[$x]}</a>";
                             }
                         }
                     ?>
                 </div>
 				
-				<!-- Settings Dept -->
-                <div class="custom-dropdown-col">
-                    <?php 
-                        if (!empty($LineMP[830])) echo "<h5>{$LineMP[830]}</h5>";
-                        for ($x = 831; $x <= 831; $x++) {
-                            if (!empty($LineMP[$x])) {
-                                echo "<a href='/Setting/{$LinkMA[$x]}.php' target='_blank'>{$LineMP[$x]}</a>";
-                            }
-                        }
-                    ?>
-                </div>
             </div>
         </div>
     </div>	
